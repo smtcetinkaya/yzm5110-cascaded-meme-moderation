@@ -1,0 +1,39 @@
+% Auto-generated LaTeX tables for YZM5110 Practical Project Report
+\begin{table}[t]
+\centering
+\caption{Main Model Comparison and Ablation Results (Mean $\pm$ Std across 3 Seeds).}
+\begin{tabular}{lcccccc}
+\toprule
+Model & Macro-F1 & Off. F1 & Off. Recall & Accuracy & AUROC & ECE $\downarrow$ \\
+\midrule
+MajorityClass & $0.3797 \pm 0.0000$ & $0.7593 \pm 0.0000$ & $1.0000 \pm 0.0000$ & $0.6120 \pm 0.0000$ & $0.5000 \pm 0.0000$ & $0.0001 \pm 0.0000$ \\
+TFIDF\_LogReg & $0.4960 \pm 0.0000$ & $0.5907 \pm 0.0000$ & $0.5732 \pm 0.0000$ & $0.5138 \pm 0.0000$ & $0.5008 \pm 0.0000$ & $0.0594 \pm 0.0000$ \\
+TextOnly & $0.4972 \pm 0.0114$ & $0.6204 \pm 0.0374$ & $0.6329 \pm 0.0815$ & $0.5310 \pm 0.0164$ & $0.5060 \pm 0.0005$ & $0.1290 \pm 0.1062$ \\
+ImageOnly & $0.5169 \pm 0.0055$ & $0.6271 \pm 0.0198$ & $0.6298 \pm 0.0390$ & $0.5427 \pm 0.0101$ & $0.5098 \pm 0.0092$ & $0.1956 \pm 0.0975$ \\
+NaiveConcat & $0.5110 \pm 0.0083$ & $0.6086 \pm 0.0140$ & $0.5966 \pm 0.0333$ & $0.5313 \pm 0.0032$ & $0.5093 \pm 0.0060$ & $0.3333 \pm 0.0446$ \\
+InteractionOnly & $0.5000 \pm 0.0136$ & $0.6025 \pm 0.0456$ & $0.5966 \pm 0.0770$ & $0.5234 \pm 0.0258$ & $0.5129 \pm 0.0122$ & $0.1437 \pm 0.1081$ \\
+BCIM\_NoModDrop & $0.5084 \pm 0.0017$ & $0.6185 \pm 0.0167$ & $0.6189 \pm 0.0327$ & $0.5335 \pm 0.0079$ & $0.5090 \pm 0.0058$ & $0.3012 \pm 0.0593$ \\
+BCIM\_Full & $0.5101 \pm 0.0026$ & $0.6082 \pm 0.0447$ & $0.5997 \pm 0.0859$ & $0.5335 \pm 0.0176$ & $0.5209 \pm 0.0108$ & $0.0289 \pm 0.0113$ \\
+UncalibratedCascade (tau=0.80) & $0.5078 \pm 0.0056$ & $0.6176 \pm 0.0318$ & $0.6189 \pm 0.0595$ & $0.5338 \pm 0.0172$ & $0.5121 \pm 0.0137$ & $0.1780 \pm 0.0952$ \\
+CalibratedCascade (tau=0.80) & $0.5101 \pm 0.0026$ & $0.6082 \pm 0.0447$ & $0.5997 \pm 0.0859$ & $0.5335 \pm 0.0176$ & $0.5209 \pm 0.0108$ & $0.0289 \pm 0.0113$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Stress-Test Robustness (Macro-F1, Mean $\pm$ Std across 3 Seeds).}
+\begin{tabular}{lccccc}
+\toprule
+Condition & NaiveConcat & BCIM\_NoModDrop & BCIM\_Full & Cal. Cascade & Esc. Rate (\%) \\
+\midrule
+Clean & $0.5110 \pm 0.0083$ & $0.5084 \pm 0.0017$ & $0.5101 \pm 0.0026$ & $0.5101 \pm 0.0026$ & $100.0 \pm 0.0$ \\
+Missing Text & $0.4750 \pm 0.0221$ & $0.5062 \pm 0.0104$ & $0.4680 \pm 0.0398$ & $0.4680 \pm 0.0398$ & $100.0 \pm 0.0$ \\
+Missing Image & $0.4801 \pm 0.0045$ & $0.4733 \pm 0.0209$ & $0.4815 \pm 0.0329$ & $0.4972 \pm 0.0114$ & $0.0 \pm 0.0$ \\
+OCR Noise 15\% & $0.5055 \pm 0.0096$ & $0.5000 \pm 0.0120$ & $0.4931 \pm 0.0248$ & $0.4931 \pm 0.0248$ & $100.0 \pm 0.0$ \\
+OCR Noise 30\% & $0.5008 \pm 0.0160$ & $0.4933 \pm 0.0152$ & $0.4766 \pm 0.0270$ & $0.4766 \pm 0.0270$ & $100.0 \pm 0.0$ \\
+Image Blur+Dark & $0.4899 \pm 0.0091$ & $0.4999 \pm 0.0085$ & $0.5037 \pm 0.0120$ & $0.5037 \pm 0.0120$ & $100.0 \pm 0.0$ \\
+Conflicting Inputs & $0.4806 \pm 0.0043$ & $0.4919 \pm 0.0176$ & $0.5027 \pm 0.0214$ & $0.5027 \pm 0.0214$ & $100.0 \pm 0.0$ \\
+\bottomrule
+\end{tabular}
+\end{table}

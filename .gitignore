@@ -1,0 +1,19 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Large regenerable artifacts & caches
+cache/
+checkpoints/
+*.pt
+*.pth
+*.zip
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/

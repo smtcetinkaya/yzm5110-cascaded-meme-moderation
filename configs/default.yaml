@@ -1,0 +1,65 @@
+# Calibrated Cost-Aware Cascaded Multimodal Moderation (YZM5110)
+project:
+  name: "yzm5110-cascaded-meme-moderation"
+  seed_split: 42
+  seeds: [42, 1024, 2026]
+  output_dir: "results"
+  figures_dir: "figures"
+  checkpoints_dir: "checkpoints"
+  cache_dir: "cache"
+
+dataset:
+  # Primary verified public Hugging Face Memotion 7k mirror (no Kaggle API key required)
+  primary_repo: "mteb/MMSoc_Memotion_corrected"
+  primary_config: null
+  fallback_repos:
+    - repo: "Ahren09/MMSoc_Memotion"
+      config: null
+    - repo: "QCRI/MemeLens"
+      config: "offensive_en__memotion"
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  smoke_test_samples: 200
+
+encoders:
+  text_model_id: "sentence-transformers/all-MiniLM-L6-v2"
+  text_dim: 384
+  text_max_length: 128
+  image_model_id: "openai/clip-vit-base-patch32"
+  image_dim: 512
+  extract_batch_size: 64
+  use_amp_fp16: true
+
+model:
+  proj_dim: 256
+  hidden_dim: 256
+  dropout: 0.25
+  modality_dropout_prob: 0.15
+
+training:
+  epochs: 25
+  smoke_epochs: 2
+  batch_size: 64
+  lr: 0.001
+  weight_decay: 0.01
+  early_stopping_patience: 6
+  grad_clip_norm: 1.0
+
+cascade:
+  default_tau: 0.80
+  tau_grid: [0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90, 0.95, 1.00]
+  tau_abstain: 0.60
+  ece_bins: 15
+
+stress_tests:
+  ocr_noise_rates: [0.15, 0.30]
+  image_blur_radius: 3.5
+  image_brightness_factor: 0.35
+  conflict_seed: 42
+
+benchmark:
+  num_latency_samples: 300
+  warmup_samples: 15
+  batch_eval_size: 32
+  top_k_failures: 15

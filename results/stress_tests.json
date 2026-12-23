@@ -1,0 +1,6256 @@
+{
+  "seeds": [
+    42,
+    1024,
+    2026
+  ],
+  "default_tau": 0.8,
+  "per_seed": {
+    "Clean": {
+      "TextOnly": [
+        {
+          "macro_f1": 0.48331162759634005,
+          "offensive_f1": 0.6690042075736325,
+          "offensive_recall": 0.7429906542056075,
+          "offensive_precision": 0.6084183673469388,
+          "accuracy": 0.550047664442326,
+          "auroc": 0.5053081968969819,
+          "ece": 0.01258308533490325,
+          "nll": 0.6847329647582425,
+          "brier_score": 0.245818299822418,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.5111928943664651,
+          "offensive_f1": 0.6141732283464567,
+          "offensive_recall": 0.6074766355140186,
+          "offensive_precision": 0.6210191082802548,
+          "accuracy": 0.5328884652049571,
+          "auroc": 0.5061578145690295,
+          "ece": 0.26939810426567323,
+          "nll": 1.1305092654109405,
+          "brier_score": 0.34104025869118343,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.49695290341842063,
+          "offensive_f1": 0.5779967159277504,
+          "offensive_recall": 0.5482866043613707,
+          "offensive_precision": 0.6111111111111112,
+          "accuracy": 0.5100095328884652,
+          "auroc": 0.5065826234050533,
+          "ece": 0.10515759195652999,
+          "nll": 0.7281444501339509,
+          "brier_score": 0.2648464478763163,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        }
+      ],
+      "ImageOnly": [
+        {
+          "macro_f1": 0.5109776048879757,
+          "offensive_f1": 0.6368460955269143,
+          "offensive_recall": 0.6542056074766355,
+          "offensive_precision": 0.620384047267356,
+          "accuracy": 0.5433746425166825,
+          "auroc": 0.5111828055753289,
+          "ece": 0.2296050536140863,
+          "nll": 0.9306807867054282,
+          "brier_score": 0.30912924442673695,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.5242214549674888,
+          "offensive_f1": 0.6448669201520912,
+          "offensive_recall": 0.660436137071651,
+          "offensive_precision": 0.6300148588410104,
+          "accuracy": 0.5548141086749285,
+          "auroc": 0.4979678063790213,
+          "ece": 0.29427964270263995,
+          "nll": 1.3745949510308388,
+          "brier_score": 0.3549536700995067,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.5154425702043612,
+          "offensive_f1": 0.5995125913891145,
+          "offensive_recall": 0.5747663551401869,
+          "offensive_precision": 0.6264855687606112,
+          "accuracy": 0.5300285986653956,
+          "auroc": 0.5202836651434782,
+          "ece": 0.06292936185976793,
+          "nll": 0.7048900649100891,
+          "brier_score": 0.25485150357998854,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        }
+      ],
+      "NaiveConcat": [
+        {
+          "macro_f1": 0.5127291907704663,
+          "offensive_f1": 0.6186374314800314,
+          "offensive_recall": 0.6152647975077882,
+          "offensive_precision": 0.6220472440944882,
+          "accuracy": 0.5357483317445186,
+          "auroc": 0.5109665740506861,
+          "ece": 0.3793943253484349,
+          "nll": 2.099009910245686,
+          "brier_score": 0.40638365116393915,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.5001862552303068,
+          "offensive_f1": 0.6183500385505012,
+          "offensive_recall": 0.6246105919003115,
+          "offensive_precision": 0.6122137404580152,
+          "accuracy": 0.5281220209723546,
+          "auroc": 0.5012189334619241,
+          "ece": 0.34754397954681476,
+          "nll": 1.781297415211024,
+          "brier_score": 0.3910497911784047,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.5202184616212435,
+          "offensive_f1": 0.5888240200166805,
+          "offensive_recall": 0.5498442367601246,
+          "offensive_precision": 0.6337522441651705,
+          "accuracy": 0.5300285986653956,
+          "auroc": 0.5156145950538473,
+          "ece": 0.27297917595860366,
+          "nll": 1.1109609532177278,
+          "brier_score": 0.34329315923963954,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        }
+      ],
+      "BCIM_NoModDrop": [
+        {
+          "macro_f1": 0.5105880084827453,
+          "offensive_f1": 0.6276923076923077,
+          "offensive_recall": 0.6355140186915887,
+          "offensive_precision": 0.6200607902735562,
+          "accuracy": 0.5386081982840801,
+          "auroc": 0.5103178794767581,
+          "ece": 0.3739262142528027,
+          "nll": 2.0352037305115194,
+          "brier_score": 0.4042314852009538,
+          "mean_gate_g": 0.508726179599762,
+          "std_gate_g": 0.009302662685513496
+        },
+        {
+          "macro_f1": 0.5079206911119851,
+          "offensive_f1": 0.6326996197718631,
+          "offensive_recall": 0.6479750778816199,
+          "offensive_precision": 0.6181277860326895,
+          "accuracy": 0.5395614871306006,
+          "auroc": 0.5154806463217678,
+          "ece": 0.30089632638587394,
+          "nll": 1.228472333473095,
+          "brier_score": 0.35296603160869666,
+          "mean_gate_g": 0.5335620045661926,
+          "std_gate_g": 0.007294792216271162
+        },
+        {
+          "macro_f1": 0.5065531703936972,
+          "offensive_f1": 0.5949878738884398,
+          "offensive_recall": 0.573208722741433,
+          "offensive_precision": 0.6184873949579832,
+          "accuracy": 0.5224022878932316,
+          "auroc": 0.5013280060009032,
+          "ece": 0.2286906992311672,
+          "nll": 0.929515339571484,
+          "brier_score": 0.3202987308614726,
+          "mean_gate_g": 0.5590855479240417,
+          "std_gate_g": 0.006239032372832298
+        }
+      ],
+      "BCIM_Full": [
+        {
+          "macro_f1": 0.5138324420677362,
+          "offensive_f1": 0.6533333333333333,
+          "offensive_recall": 0.6869158878504673,
+          "offensive_precision": 0.6228813559322034,
+          "accuracy": 0.553860819828408,
+          "auroc": 0.5056430687271809,
+          "ece": 0.019813670585903227,
+          "nll": 0.6880859098910719,
+          "brier_score": 0.24748049933942684,
+          "mean_gate_g": 0.5045437812805176,
+          "std_gate_g": 0.00641009584069252
+        },
+        {
+          "macro_f1": 0.5078067764520806,
+          "offensive_f1": 0.5472197705207414,
+          "offensive_recall": 0.48286604361370716,
+          "offensive_precision": 0.6313645621181263,
+          "accuracy": 0.5109628217349858,
+          "auroc": 0.5283741685610844,
+          "ece": 0.04479973462789372,
+          "nll": 0.6899105206347337,
+          "brier_score": 0.24839087201345628,
+          "mean_gate_g": 0.5028188228607178,
+          "std_gate_g": 0.0032474331092089415
+        },
+        {
+          "macro_f1": 0.5087312539367335,
+          "offensive_f1": 0.623938223938224,
+          "offensive_recall": 0.6292834890965732,
+          "offensive_precision": 0.6186830015313936,
+          "accuracy": 0.5357483317445186,
+          "auroc": 0.5287109539445988,
+          "ece": 0.022075532560012143,
+          "nll": 0.6849471471760412,
+          "brier_score": 0.2458863461725858,
+          "mean_gate_g": 0.5265389680862427,
+          "std_gate_g": 0.003198581514880061
+        }
+      ],
+      "CalibratedCascade": [
+        {
+          "macro_f1": 0.5138324420677362,
+          "offensive_f1": 0.6533333333333333,
+          "offensive_recall": 0.6869158878504673,
+          "offensive_precision": 0.6228813559322034,
+          "accuracy": 0.553860819828408,
+          "auroc": 0.5056449822804964,
+          "ece": 0.019813669088948296,
+          "nll": 0.6880859105542677,
+          "brier_score": 0.24748049966161229,
+          "escalation_rate": 1.0,
+          "early_exit_rate": 0.0,
+          "early_exit_fnr": 0.0,
+          "abstention_rate": 0.9504289799809342,
+          "selective_macro_f1": 0.46967257112184646,
+          "mean_stage1_conf": 0.5584168042644249,
+          "mean_stage2_conf": 0.5427815066060973
+        },
+        {
+          "macro_f1": 0.5078067764520806,
+          "offensive_f1": 0.5472197705207414,
+          "offensive_recall": 0.48286604361370716,
+          "offensive_precision": 0.6313645621181263,
+          "accuracy": 0.5109628217349858,
+          "auroc": 0.5283741685610844,
+          "ece": 0.04479973454813895,
+          "nll": 0.6899105216210198,
+          "brier_score": 0.24839087250567363,
+          "escalation_rate": 1.0,
+          "early_exit_rate": 0.0,
+          "early_exit_fnr": 0.0,
+          "abstention_rate": 1.0,
+          "selective_macro_f1": 0.5078067764520806,
+          "mean_stage1_conf": 0.5482741620271759,
+          "mean_stage2_conf": 0.518981921912926
+        },
+        {
+          "macro_f1": 0.5087312539367335,
+          "offensive_f1": 0.623938223938224,
+          "offensive_recall": 0.6292834890965732,
+          "offensive_precision": 0.6186830015313936,
+          "accuracy": 0.5357483317445186,
+          "auroc": 0.5287109539445988,
+          "ece": 0.02207552972240538,
+          "nll": 0.6849471495721122,
+          "brier_score": 0.245886347387066,
+          "escalation_rate": 1.0,
+          "early_exit_rate": 0.0,
+          "early_exit_fnr": 0.0,
+          "abstention_rate": 0.8894184938036225,
+          "selective_macro_f1": 0.41479020548787987,
+          "mean_stage1_conf": 0.5175119367275912,
+          "mean_stage2_conf": 0.5473753930403663
+        }
+      ]
+    },
+    "Missing Text": {
+      "TextOnly": [
+        {
+          "macro_f1": 0.37965700768775873,
+          "offensive_f1": 0.7593140153755175,
+          "offensive_recall": 1.0,
+          "offensive_precision": 0.6120114394661582,
+          "accuracy": 0.6120114394661582,
+          "auroc": 0.5,
+          "ece": 0.07488680567709571,
+          "nll": 0.6792470808096263,
+          "brier_score": 0.24306147109323828,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.27953296703296704,
+          "offensive_f1": 0.0,
+          "offensive_recall": 0.0,
+          "offensive_precision": 0.0,
+          "accuracy": 0.38798856053384173,
+          "auroc": 0.5006027692943581,
+          "ece": 0.3681591973489983,
+          "nll": 0.9721161089434974,
+          "brier_score": 0.37299463200431543,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.37965700768775873,
+          "offensive_f1": 0.7593140153755175,
+          "offensive_recall": 1.0,
+          "offensive_precision": 0.6120114394661582,
+          "accuracy": 0.6120114394661582,
+          "auroc": 0.5,
+          "ece": 0.02200233254464501,
+          "nll": 0.6688746059444584,
+          "brier_score": 0.2379375400661243,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        }
+      ],
+      "ImageOnly": [
+        {
+          "macro_f1": 0.5109776048879757,
+          "offensive_f1": 0.6368460955269143,
+          "offensive_recall": 0.6542056074766355,
+          "offensive_precision": 0.620384047267356,
+          "accuracy": 0.5433746425166825,
+          "auroc": 0.5111828055753289,
+          "ece": 0.2296050536140863,
+          "nll": 0.9306807867054282,
+          "brier_score": 0.30912924442673695,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.5242214549674888,
+          "offensive_f1": 0.6448669201520912,
+          "offensive_recall": 0.660436137071651,
+          "offensive_precision": 0.6300148588410104,
+          "accuracy": 0.5548141086749285,
+          "auroc": 0.4979678063790213,
+          "ece": 0.29427964270263995,
+          "nll": 1.3745949510308388,
+          "brier_score": 0.3549536700995067,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.5154425702043612,
+          "offensive_f1": 0.5995125913891145,
+          "offensive_recall": 0.5747663551401869,
+          "offensive_precision": 0.6264855687606112,
+          "accuracy": 0.5300285986653956,
+          "auroc": 0.5202836651434782,
+          "ece": 0.06292936185976793,
+          "nll": 0.7048900649100891,
+          "brier_score": 0.25485150357998854,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        }
+      ],
+      "NaiveConcat": [
+        {
+          "macro_f1": 0.4557133131757938,
+          "offensive_f1": 0.7327858496525584,
+          "offensive_recall": 0.9034267912772586,
+          "offensive_precision": 0.6163655685441021,
+          "accuracy": 0.5967588179218303,
+          "auroc": 0.47524818786501033,
+          "ece": 0.3241546661994203,
+          "nll": 1.6696375314752794,
+          "brier_score": 0.3561580811018967,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.46345851109277436,
+          "offensive_f1": 0.7171521035598706,
+          "offensive_recall": 0.8629283489096573,
+          "offensive_precision": 0.6135105204872646,
+          "accuracy": 0.5834127740705434,
+          "auroc": 0.5052354818709959,
+          "ece": 0.27787583992613196,
+          "nll": 1.2319982666958125,
+          "brier_score": 0.33126783411734784,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.5059307153784128,
+          "offensive_f1": 0.5987158908507223,
+          "offensive_recall": 0.5809968847352025,
+          "offensive_precision": 0.6175496688741722,
+          "accuracy": 0.5233555767397522,
+          "auroc": 0.5156911371864643,
+          "ece": 0.16534147264650742,
+          "nll": 0.7967469136065092,
+          "brier_score": 0.2852365340572398,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        }
+      ],
+      "BCIM_NoModDrop": [
+        {
+          "macro_f1": 0.5162994117400478,
+          "offensive_f1": 0.5919208573784006,
+          "offensive_recall": 0.559190031152648,
+          "offensive_precision": 0.6287215411558669,
+          "accuracy": 0.5281220209723546,
+          "auroc": 0.5189786217823601,
+          "ece": 0.36768775525576447,
+          "nll": 1.891382261169991,
+          "brier_score": 0.40225598986464167,
+          "mean_gate_g": 0.5088143944740295,
+          "std_gate_g": 0.006235192995518446
+        },
+        {
+          "macro_f1": 0.49182621058937853,
+          "offensive_f1": 0.6042154566744731,
+          "offensive_recall": 0.602803738317757,
+          "offensive_precision": 0.6056338028169014,
+          "accuracy": 0.5166825548141086,
+          "auroc": 0.49954457431092947,
+          "ece": 0.3244829126658674,
+          "nll": 1.2851089103407647,
+          "brier_score": 0.369542808448042,
+          "mean_gate_g": 0.5242056250572205,
+          "std_gate_g": 0.004430913366377354
+        },
+        {
+          "macro_f1": 0.5105002803813186,
+          "offensive_f1": 0.6593567251461988,
+          "offensive_recall": 0.7024922118380063,
+          "offensive_precision": 0.6212121212121212,
+          "accuracy": 0.555767397521449,
+          "auroc": 0.5204176138755578,
+          "ece": 0.20752282515771908,
+          "nll": 0.8774232033642124,
+          "brier_score": 0.29614529368410486,
+          "mean_gate_g": 0.5463515520095825,
+          "std_gate_g": 0.004826377145946026
+        }
+      ],
+      "BCIM_Full": [
+        {
+          "macro_f1": 0.5054826613327934,
+          "offensive_f1": 0.6704789135096497,
+          "offensive_recall": 0.7305295950155763,
+          "offensive_precision": 0.619550858652576,
+          "accuracy": 0.5605338417540515,
+          "auroc": 0.4988097698378072,
+          "ece": 0.0239427427772798,
+          "nll": 0.687105354068889,
+          "brier_score": 0.24699105136260777,
+          "mean_gate_g": 0.5046171545982361,
+          "std_gate_g": 0.004128269851207733
+        },
+        {
+          "macro_f1": 0.48550098510652506,
+          "offensive_f1": 0.6704067321178121,
+          "offensive_recall": 0.7445482866043613,
+          "offensive_precision": 0.6096938775510204,
+          "accuracy": 0.551954242135367,
+          "auroc": 0.5224478939432211,
+          "ece": 0.028066086615688764,
+          "nll": 0.6845681237463602,
+          "brier_score": 0.24572820888977134,
+          "mean_gate_g": 0.5024450421333313,
+          "std_gate_g": 0.002311111195012927
+        },
+        {
+          "macro_f1": 0.41295560822062966,
+          "offensive_f1": 0.7498485766202302,
+          "offensive_recall": 0.9641744548286605,
+          "offensive_precision": 0.6134786917740337,
+          "accuracy": 0.6062917063870352,
+          "auroc": 0.5271016556063285,
+          "ece": 0.04142414713837739,
+          "nll": 0.6716605788892568,
+          "brier_score": 0.2393558447176234,
+          "mean_gate_g": 0.5184123516082764,
+          "std_gate_g": 0.0027522819582372904
+        }
+      ],
+      "CalibratedCascade": [
+        {
+          "macro_f1": 0.5054826613327934,
+          "offensive_f1": 0.6704789135096497,
+          "offensive_recall": 0.7305295950155763,
+          "offensive_precision": 0.619550858652576,
+          "accuracy": 0.5605338417540515,
+          "auroc": 0.4988097698378072,
+          "ece": 0.023942743887708267,
+          "nll": 0.6871053560873706,
+          "brier_score": 0.24699105236356939,
+          "escalation_rate": 1.0,
+          "early_exit_rate": 0.0,
+          "early_exit_fnr": 0.0,
+          "abstention_rate": 0.9876072449952336,
+          "selective_macro_f1": 0.4090909090909091,
+          "mean_stage1_conf": 0.5581847630598623,
+          "mean_stage2_conf": 0.5365910978663431
+        },
+        {
+          "macro_f1": 0.48550098510652506,
+          "offensive_f1": 0.6704067321178121,
+          "offensive_recall": 0.7445482866043613,
+          "offensive_precision": 0.6096938775510204,
+          "accuracy": 0.551954242135367,
+          "auroc": 0.5224459803899056,
+          "ece": 0.028066087832511362,
+          "nll": 0.6845681251142793,
+          "brier_score": 0.2457282095665995,
+          "escalation_rate": 1.0,
+          "early_exit_rate": 0.0,
+          "early_exit_fnr": 0.0,
+          "abstention_rate": 1.0,
+          "selective_macro_f1": 0.48550098510652506,
+          "mean_stage1_conf": 0.5282617018323805,
+          "mean_stage2_conf": 0.5238881543028556
+        },
+        {
+          "macro_f1": 0.41295560822062966,
+          "offensive_f1": 0.7498485766202302,
+          "offensive_recall": 0.9641744548286605,
+          "offensive_precision": 0.6134786917740337,
+          "accuracy": 0.6062917063870352,
+          "auroc": 0.527103569159644,
+          "ece": 0.04142414817847998,
+          "nll": 0.6716605792467256,
+          "brier_score": 0.239355844923357,
+          "escalation_rate": 1.0,
+          "early_exit_rate": 0.0,
+          "early_exit_fnr": 0.0,
+          "abstention_rate": 0.8408007626310772,
+          "selective_macro_f1": 0.4035714285714286,
+          "mean_stage1_conf": 0.5203867323015308,
+          "mean_stage2_conf": 0.5648675582085553
+        }
+      ]
+    },
+    "Missing Image": {
+      "TextOnly": [
+        {
+          "macro_f1": 0.48331162759634005,
+          "offensive_f1": 0.6690042075736325,
+          "offensive_recall": 0.7429906542056075,
+          "offensive_precision": 0.6084183673469388,
+          "accuracy": 0.550047664442326,
+          "auroc": 0.5053081968969819,
+          "ece": 0.01258308533490325,
+          "nll": 0.6847329647582425,
+          "brier_score": 0.245818299822418,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.5111928943664651,
+          "offensive_f1": 0.6141732283464567,
+          "offensive_recall": 0.6074766355140186,
+          "offensive_precision": 0.6210191082802548,
+          "accuracy": 0.5328884652049571,
+          "auroc": 0.5061578145690295,
+          "ece": 0.26939810426567323,
+          "nll": 1.1305092654109405,
+          "brier_score": 0.34104025869118343,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.49695290341842063,
+          "offensive_f1": 0.5779967159277504,
+          "offensive_recall": 0.5482866043613707,
+          "offensive_precision": 0.6111111111111112,
+          "accuracy": 0.5100095328884652,
+          "auroc": 0.5065826234050533,
+          "ece": 0.10515759195652999,
+          "nll": 0.7281444501339509,
+          "brier_score": 0.2648464478763163,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        }
+      ],
+      "ImageOnly": [
+        {
+          "macro_f1": 0.37965700768775873,
+          "offensive_f1": 0.7593140153755175,
+          "offensive_recall": 1.0,
+          "offensive_precision": 0.6120114394661582,
+          "accuracy": 0.6120114394661582,
+          "auroc": 0.49939723070564196,
+          "ece": 0.13252865870414865,
+          "nll": 0.7100204184683693,
+          "brier_score": 0.25501728287488973,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.37965700768775873,
+          "offensive_f1": 0.7593140153755175,
+          "offensive_recall": 1.0,
+          "offensive_precision": 0.6120114394661582,
+          "accuracy": 0.6120114394661582,
+          "auroc": 0.5,
+          "ece": 0.37687229428323143,
+          "nll": 1.752536084495206,
+          "brier_score": 0.37948616362702575,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.37965700768775873,
+          "offensive_f1": 0.7593140153755175,
+          "offensive_recall": 1.0,
+          "offensive_precision": 0.6120114394661582,
+          "accuracy": 0.6120114394661582,
+          "auroc": 0.5,
+          "ece": 0.09253192629782325,
+          "nll": 0.6851745270197884,
+          "brier_score": 0.24601559481310498,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        }
+      ],
+      "NaiveConcat": [
+        {
+          "macro_f1": 0.4861635712103942,
+          "offensive_f1": 0.566006600660066,
+          "offensive_recall": 0.5342679127725857,
+          "offensive_precision": 0.6017543859649123,
+          "accuracy": 0.49857006673021925,
+          "auroc": 0.49921161603404596,
+          "ece": 0.4035173381404525,
+          "nll": 2.1386480089358946,
+          "brier_score": 0.4212106473084006,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.47856443669511484,
+          "offensive_f1": 0.594383775351014,
+          "offensive_recall": 0.5934579439252337,
+          "offensive_precision": 0.5953125,
+          "accuracy": 0.5042897998093422,
+          "auroc": 0.48162223395868253,
+          "ece": 0.38457938257057944,
+          "nll": 1.8769337260241563,
+          "brier_score": 0.41381150871235767,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.4755,
+          "offensive_f1": 0.576,
+          "offensive_recall": 0.5607476635514018,
+          "offensive_precision": 0.5921052631578947,
+          "accuracy": 0.4947569113441373,
+          "auroc": 0.4820585241145988,
+          "ece": 0.30603975581681736,
+          "nll": 1.1226634170352328,
+          "brier_score": 0.3583853210611944,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        }
+      ],
+      "BCIM_NoModDrop": [
+        {
+          "macro_f1": 0.476965407364473,
+          "offensive_f1": 0.6026133743274404,
+          "offensive_recall": 0.6105919003115264,
+          "offensive_precision": 0.5948406676783005,
+          "accuracy": 0.5071496663489037,
+          "auroc": 0.47069584452762014,
+          "ece": 0.38132233728615084,
+          "nll": 1.8755765387397516,
+          "brier_score": 0.41315428347889793,
+          "mean_gate_g": 0.5063135623931885,
+          "std_gate_g": 0.008007471449673176
+        },
+        {
+          "macro_f1": 0.4969390431231501,
+          "offensive_f1": 0.583739837398374,
+          "offensive_recall": 0.559190031152648,
+          "offensive_precision": 0.6105442176870748,
+          "accuracy": 0.5119161105815062,
+          "auroc": 0.5065558336586374,
+          "ece": 0.311783595626119,
+          "nll": 1.1919131067602007,
+          "brier_score": 0.3659514512254222,
+          "mean_gate_g": 0.524328887462616,
+          "std_gate_g": 0.006004600320011377
+        },
+        {
+          "macro_f1": 0.44607311157563534,
+          "offensive_f1": 0.42231075697211157,
+          "offensive_recall": 0.3302180685358255,
+          "offensive_precision": 0.585635359116022,
+          "accuracy": 0.4470924690181125,
+          "auroc": 0.4919324592221789,
+          "ece": 0.3055061883753871,
+          "nll": 1.021014554839226,
+          "brier_score": 0.3591280727856257,
+          "mean_gate_g": 0.5417163968086243,
+          "std_gate_g": 0.005714643746614456
+        }
+      ],
+      "BCIM_Full": [
+        {
+          "macro_f1": 0.47496513301940557,
+          "offensive_f1": 0.5665584415584416,
+          "offensive_recall": 0.543613707165109,
+          "offensive_precision": 0.5915254237288136,
+          "accuracy": 0.4909437559580553,
+          "auroc": 0.48634488354114525,
+          "ece": 0.04908439892036101,
+          "nll": 0.6965225293278813,
+          "brier_score": 0.25167612176102155,
+          "mean_gate_g": 0.5029793977737427,
+          "std_gate_g": 0.004721146076917648
+        },
+        {
+          "macro_f1": 0.524690617146802,
+          "offensive_f1": 0.597187758478081,
+          "offensive_recall": 0.5623052959501558,
+          "offensive_precision": 0.63668430335097,
+          "accuracy": 0.5357483317445186,
+          "auroc": 0.5409959662296111,
+          "ece": 0.023217208676388195,
+          "nll": 0.6910889436006461,
+          "brier_score": 0.24897123756887585,
+          "mean_gate_g": 0.502112090587616,
+          "std_gate_g": 0.0025999220088124275
+        },
+        {
+          "macro_f1": 0.4449874795083301,
+          "offensive_f1": 0.3613916947250281,
+          "offensive_recall": 0.2507788161993769,
+          "offensive_precision": 0.6465863453815262,
+          "accuracy": 0.45757864632983797,
+          "auroc": 0.536678989950018,
+          "ece": 0.11297119788832609,
+          "nll": 0.7230852341120528,
+          "brier_score": 0.2644979609639332,
+          "mean_gate_g": 0.5141252279281616,
+          "std_gate_g": 0.002866338938474655
+        }
+      ],
+      "CalibratedCascade": [
+        {
+          "macro_f1": 0.48331162759634005,
+          "offensive_f1": 0.6690042075736325,
+          "offensive_recall": 0.7429906542056075,
+          "offensive_precision": 0.6084183673469388,
+          "accuracy": 0.550047664442326,
+          "auroc": 0.5053081968969819,
+          "ece": 0.008369139822098852,
+          "nll": 0.683749142292881,
+          "brier_score": 0.2453451428296533,
+          "escalation_rate": 0.0,
+          "early_exit_rate": 1.0,
+          "early_exit_fnr": 0.2570093457943925,
+          "abstention_rate": 0.8265014299332698,
+          "selective_macro_f1": 0.396337066769216,
+          "mean_stage1_conf": 0.5584168042644249,
+          "mean_stage2_conf": 0.5400281543669474
+        },
+        {
+          "macro_f1": 0.5111928943664651,
+          "offensive_f1": 0.6141732283464567,
+          "offensive_recall": 0.6074766355140186,
+          "offensive_precision": 0.6210191082802548,
+          "accuracy": 0.5328884652049571,
+          "auroc": 0.5061578145690295,
+          "ece": 0.03747408126187546,
+          "nll": 0.6921574091818875,
+          "brier_score": 0.2494899458646833,
+          "escalation_rate": 0.0,
+          "early_exit_rate": 1.0,
+          "early_exit_fnr": 0.3925233644859813,
+          "abstention_rate": 0.892278360343184,
+          "selective_macro_f1": 0.5567854963828118,
+          "mean_stage1_conf": 0.5482741620271759,
+          "mean_stage2_conf": 0.5125311223605231
+        },
+        {
+          "macro_f1": 0.49695290341842063,
+          "offensive_f1": 0.5779967159277504,
+          "offensive_recall": 0.5482866043613707,
+          "offensive_precision": 0.6111111111111112,
+          "accuracy": 0.5100095328884652,
+          "auroc": 0.5065826234050533,
+          "ece": 0.0075024038391259965,
+          "nll": 0.6925854962721203,
+          "brier_score": 0.24971932083051168,
+          "escalation_rate": 0.0,
+          "early_exit_rate": 1.0,
+          "early_exit_fnr": 0.4517133956386293,
+          "abstention_rate": 1.0,
+          "selective_macro_f1": 0.49695290341842063,
+          "mean_stage1_conf": 0.5175119367275912,
+          "mean_stage2_conf": 0.5705498449601244
+        }
+      ]
+    },
+    "OCR Noise 15%": {
+      "TextOnly": [
+        {
+          "macro_f1": 0.4583912372128932,
+          "offensive_f1": 0.7273885350318471,
+          "offensive_recall": 0.8894080996884736,
+          "offensive_precision": 0.615301724137931,
+          "accuracy": 0.5919923736892279,
+          "auroc": 0.4873973378646276,
+          "ece": 0.048888454531577745,
+          "nll": 0.6810713975886739,
+          "brier_score": 0.24399383419566267,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.49317142304966827,
+          "offensive_f1": 0.6511627906976745,
+          "offensive_recall": 0.6978193146417445,
+          "offensive_precision": 0.6103542234332425,
+          "accuracy": 0.5424213536701621,
+          "auroc": 0.5034750128208072,
+          "ece": 0.27688256049798615,
+          "nll": 1.1482353160561052,
+          "brier_score": 0.33521967360414984,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.4823275247568184,
+          "offensive_f1": 0.636296840558413,
+          "offensive_recall": 0.6744548286604362,
+          "offensive_precision": 0.6022253129346314,
+          "accuracy": 0.5281220209723546,
+          "auroc": 0.49415600817469973,
+          "ece": 0.08600511746365644,
+          "nll": 0.7056126822270206,
+          "brier_score": 0.2554682325386674,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        }
+      ],
+      "ImageOnly": [
+        {
+          "macro_f1": 0.5109776048879757,
+          "offensive_f1": 0.6368460955269143,
+          "offensive_recall": 0.6542056074766355,
+          "offensive_precision": 0.620384047267356,
+          "accuracy": 0.5433746425166825,
+          "auroc": 0.5111828055753289,
+          "ece": 0.2296050536140863,
+          "nll": 0.9306807867054282,
+          "brier_score": 0.30912924442673695,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.5242214549674888,
+          "offensive_f1": 0.6448669201520912,
+          "offensive_recall": 0.660436137071651,
+          "offensive_precision": 0.6300148588410104,
+          "accuracy": 0.5548141086749285,
+          "auroc": 0.4979678063790213,
+          "ece": 0.29427964270263995,
+          "nll": 1.3745949510308388,
+          "brier_score": 0.3549536700995067,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.5154425702043612,
+          "offensive_f1": 0.5995125913891145,
+          "offensive_recall": 0.5747663551401869,
+          "offensive_precision": 0.6264855687606112,
+          "accuracy": 0.5300285986653956,
+          "auroc": 0.5202836651434782,
+          "ece": 0.06292936185976793,
+          "nll": 0.7048900649100891,
+          "brier_score": 0.25485150357998854,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        }
+      ],
+      "NaiveConcat": [
+        {
+          "macro_f1": 0.5016342188473336,
+          "offensive_f1": 0.6408345752608048,
+          "offensive_recall": 0.6697819314641744,
+          "offensive_precision": 0.6142857142857143,
+          "accuracy": 0.540514775977121,
+          "auroc": 0.5174650011098609,
+          "ece": 0.36710223809292,
+          "nll": 2.011365631108638,
+          "brier_score": 0.39031434849152696,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.49618214971834196,
+          "offensive_f1": 0.6609195402298851,
+          "offensive_recall": 0.7165109034267912,
+          "offensive_precision": 0.6133333333333333,
+          "accuracy": 0.550047664442326,
+          "auroc": 0.5202702702702703,
+          "ece": 0.3391449832460354,
+          "nll": 1.6543344827273836,
+          "brier_score": 0.36849560801428227,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.5187785467818178,
+          "offensive_f1": 0.6187845303867403,
+          "offensive_recall": 0.6105919003115264,
+          "offensive_precision": 0.6272,
+          "accuracy": 0.5395614871306006,
+          "auroc": 0.5378462574724256,
+          "ece": 0.24418554865669467,
+          "nll": 0.9828106178168169,
+          "brier_score": 0.31720270510806,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        }
+      ],
+      "BCIM_NoModDrop": [
+        {
+          "macro_f1": 0.50548887467821,
+          "offensive_f1": 0.6718972895863052,
+          "offensive_recall": 0.7336448598130841,
+          "offensive_precision": 0.6197368421052631,
+          "accuracy": 0.561487130600572,
+          "auroc": 0.5138235091506119,
+          "ece": 0.3656330405239066,
+          "nll": 2.011525285127753,
+          "brier_score": 0.3849496066508861,
+          "mean_gate_g": 0.5108189582824707,
+          "std_gate_g": 0.009212021715939045
+        },
+        {
+          "macro_f1": 0.5111229788221363,
+          "offensive_f1": 0.6588579795021962,
+          "offensive_recall": 0.7009345794392523,
+          "offensive_precision": 0.6215469613259669,
+          "accuracy": 0.555767397521449,
+          "auroc": 0.5170038347608441,
+          "ece": 0.28844599061986487,
+          "nll": 1.1752693608310913,
+          "brier_score": 0.34382188384582285,
+          "mean_gate_g": 0.5327248573303223,
+          "std_gate_g": 0.006372686941176653
+        },
+        {
+          "macro_f1": 0.4832671407900003,
+          "offensive_f1": 0.6049382716049383,
+          "offensive_recall": 0.6105919003115264,
+          "offensive_precision": 0.599388379204893,
+          "accuracy": 0.5119161105815062,
+          "auroc": 0.5006812249802903,
+          "ece": 0.23627209607991181,
+          "nll": 0.8882132900257127,
+          "brier_score": 0.31176079519586086,
+          "mean_gate_g": 0.5583834648132324,
+          "std_gate_g": 0.005841382313519716
+        }
+      ],
+      "BCIM_Full": [
+        {
+          "macro_f1": 0.46409704514858463,
+          "offensive_f1": 0.6980756469807564,
+          "offensive_recall": 0.8193146417445483,
+          "offensive_precision": 0.608092485549133,
+          "accuracy": 0.5662535748331744,
+          "auroc": 0.4889090449838114,
+          "ece": 0.015800585652443234,
+          "nll": 0.6836464840315148,
+          "brier_score": 0.24526822841005766,
+          "mean_gate_g": 0.5046912431716919,
+          "std_gate_g": 0.005772609729319811
+        },
+        {
+          "macro_f1": 0.5246156660927656,
+          "offensive_f1": 0.6089068825910932,
+          "offensive_recall": 0.5856697819314641,
+          "offensive_precision": 0.6340640809443507,
+          "accuracy": 0.5395614871306006,
+          "auroc": 0.5285999678523043,
+          "ece": 0.021218129489624083,
+          "nll": 0.6886425988104135,
+          "brier_score": 0.2477572673065984,
+          "mean_gate_g": 0.5020526051521301,
+          "std_gate_g": 0.0031377337872982025
+        },
+        {
+          "macro_f1": 0.49073370482944956,
+          "offensive_f1": 0.6805555555555556,
+          "offensive_recall": 0.7632398753894081,
+          "offensive_precision": 0.6140350877192983,
+          "accuracy": 0.561487130600572,
+          "auroc": 0.4989513727831485,
+          "ece": 0.013713622513671982,
+          "nll": 0.6833831942236538,
+          "brier_score": 0.24518334243113904,
+          "mean_gate_g": 0.5260450839996338,
+          "std_gate_g": 0.003228705143555999
+        }
+      ],
+      "CalibratedCascade": [
+        {
+          "macro_f1": 0.46409704514858463,
+          "offensive_f1": 0.6980756469807564,
+          "offensive_recall": 0.8193146417445483,
+          "offensive_precision": 0.608092485549133,
+          "accuracy": 0.5662535748331744,
+          "auroc": 0.4889090449838114,
+          "ece": 0.015800587125983895,
+          "nll": 0.683646482998105,
+          "brier_score": 0.24526822789598735,
+          "escalation_rate": 1.0,
+          "early_exit_rate": 0.0,
+          "early_exit_fnr": 0.0,
+          "abstention_rate": 0.9122974261201144,
+          "selective_macro_f1": 0.425,
+          "mean_stage1_conf": 0.5671706051072428,
+          "mean_stage2_conf": 0.551652956766573
+        },
+        {
+          "macro_f1": 0.5246156660927656,
+          "offensive_f1": 0.6089068825910932,
+          "offensive_recall": 0.5856697819314641,
+          "offensive_precision": 0.6340640809443507,
+          "accuracy": 0.5395614871306006,
+          "auroc": 0.5285999678523043,
+          "ece": 0.02121813030761245,
+          "nll": 0.6886426009983525,
+          "brier_score": 0.2477572683933896,
+          "escalation_rate": 1.0,
+          "early_exit_rate": 0.0,
+          "early_exit_fnr": 0.0,
+          "abstention_rate": 1.0,
+          "selective_macro_f1": 0.5246156660927656,
+          "mean_stage1_conf": 0.5545280609996329,
+          "mean_stage2_conf": 0.518343356822988
+        },
+        {
+          "macro_f1": 0.49073370482944956,
+          "offensive_f1": 0.6805555555555556,
+          "offensive_recall": 0.7632398753894081,
+          "offensive_precision": 0.6140350877192983,
+          "accuracy": 0.561487130600572,
+          "auroc": 0.4989513727831485,
+          "ece": 0.013713624490187417,
+          "nll": 0.6833831943113147,
+          "brier_score": 0.24518334246678572,
+          "escalation_rate": 1.0,
+          "early_exit_rate": 0.0,
+          "early_exit_fnr": 0.0,
+          "abstention_rate": 0.8732125834127741,
+          "selective_macro_f1": 0.4056543547651619,
+          "mean_stage1_conf": 0.5179916050014047,
+          "mean_stage2_conf": 0.548966776466095
+        }
+      ]
+    },
+    "OCR Noise 30%": {
+      "TextOnly": [
+        {
+          "macro_f1": 0.4212016495870851,
+          "offensive_f1": 0.7373612823674476,
+          "offensive_recall": 0.9314641744548287,
+          "offensive_precision": 0.610204081632653,
+          "accuracy": 0.5938989513822688,
+          "auroc": 0.48935490290630473,
+          "ece": 0.060814562726861754,
+          "nll": 0.6796911796789972,
+          "brier_score": 0.24328164544497,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.4795680055461675,
+          "offensive_f1": 0.6884353741496598,
+          "offensive_recall": 0.7881619937694704,
+          "offensive_precision": 0.6111111111111112,
+          "accuracy": 0.563393708293613,
+          "auroc": 0.4871983283198236,
+          "ece": 0.28867285364432643,
+          "nll": 1.3348234418963558,
+          "brier_score": 0.34419056005439136,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.4641968838275268,
+          "offensive_f1": 0.6925133689839572,
+          "offensive_recall": 0.8068535825545171,
+          "offensive_precision": 0.6065573770491803,
+          "accuracy": 0.561487130600572,
+          "auroc": 0.49626857103492616,
+          "ece": 0.07540598300039714,
+          "nll": 0.7049364130025337,
+          "brier_score": 0.25342658289118214,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        }
+      ],
+      "ImageOnly": [
+        {
+          "macro_f1": 0.5109776048879757,
+          "offensive_f1": 0.6368460955269143,
+          "offensive_recall": 0.6542056074766355,
+          "offensive_precision": 0.620384047267356,
+          "accuracy": 0.5433746425166825,
+          "auroc": 0.5111828055753289,
+          "ece": 0.2296050536140863,
+          "nll": 0.9306807867054282,
+          "brier_score": 0.30912924442673695,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.5242214549674888,
+          "offensive_f1": 0.6448669201520912,
+          "offensive_recall": 0.660436137071651,
+          "offensive_precision": 0.6300148588410104,
+          "accuracy": 0.5548141086749285,
+          "auroc": 0.4979678063790213,
+          "ece": 0.29427964270263995,
+          "nll": 1.3745949510308388,
+          "brier_score": 0.3549536700995067,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.5154425702043612,
+          "offensive_f1": 0.5995125913891145,
+          "offensive_recall": 0.5747663551401869,
+          "offensive_precision": 0.6264855687606112,
+          "accuracy": 0.5300285986653956,
+          "auroc": 0.5202836651434782,
+          "ece": 0.06292936185976793,
+          "nll": 0.7048900649100891,
+          "brier_score": 0.25485150357998854,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        }
+      ],
+      "NaiveConcat": [
+        {
+          "macro_f1": 0.49233712306096417,
+          "offensive_f1": 0.6704304869442484,
+          "offensive_recall": 0.7398753894080997,
+          "offensive_precision": 0.6129032258064516,
+          "accuracy": 0.5548141086749285,
+          "auroc": 0.4873762887781579,
+          "ece": 0.36356738086279466,
+          "nll": 2.2263523627996307,
+          "brier_score": 0.393867747163163,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.48698846670194573,
+          "offensive_f1": 0.6786953504510757,
+          "offensive_recall": 0.7616822429906542,
+          "offensive_precision": 0.6120150187734669,
+          "accuracy": 0.5586272640610105,
+          "auroc": 0.5120305096940612,
+          "ece": 0.35388126880898196,
+          "nll": 1.857832247335039,
+          "brier_score": 0.37190604882045153,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.5231818181818182,
+          "offensive_f1": 0.6363636363636364,
+          "offensive_recall": 0.6433021806853583,
+          "offensive_precision": 0.6295731707317073,
+          "accuracy": 0.550047664442326,
+          "auroc": 0.5155150902814454,
+          "ece": 0.24265823406930853,
+          "nll": 1.0180011916903076,
+          "brier_score": 0.32368153957728474,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        }
+      ],
+      "BCIM_NoModDrop": [
+        {
+          "macro_f1": 0.4720207521358697,
+          "offensive_f1": 0.679890560875513,
+          "offensive_recall": 0.7741433021806854,
+          "offensive_precision": 0.6060975609756097,
+          "accuracy": 0.553860819828408,
+          "auroc": 0.506504167719121,
+          "ece": 0.37034889555436773,
+          "nll": 2.078936032598679,
+          "brier_score": 0.39176498832535095,
+          "mean_gate_g": 0.512257993221283,
+          "std_gate_g": 0.00843439158052206
+        },
+        {
+          "macro_f1": 0.5065552038363581,
+          "offensive_f1": 0.6514369933677229,
+          "offensive_recall": 0.6884735202492211,
+          "offensive_precision": 0.6181818181818182,
+          "accuracy": 0.5490943755958055,
+          "auroc": 0.5078149517401853,
+          "ece": 0.29242612488026926,
+          "nll": 1.2064385702046911,
+          "brier_score": 0.34663994571338186,
+          "mean_gate_g": 0.5326035618782043,
+          "std_gate_g": 0.005983944982290268
+        },
+        {
+          "macro_f1": 0.5013666072489602,
+          "offensive_f1": 0.6444444444444445,
+          "offensive_recall": 0.677570093457944,
+          "offensive_precision": 0.614406779661017,
+          "accuracy": 0.5424213536701621,
+          "auroc": 0.5087851232711046,
+          "ece": 0.207387744311467,
+          "nll": 0.8725069141598576,
+          "brier_score": 0.3025604477786065,
+          "mean_gate_g": 0.5581533908843994,
+          "std_gate_g": 0.0053205545991659164
+        }
+      ],
+      "BCIM_Full": [
+        {
+          "macro_f1": 0.44205998658742457,
+          "offensive_f1": 0.7228915662650602,
+          "offensive_recall": 0.8878504672897196,
+          "offensive_precision": 0.6096256684491979,
+          "accuracy": 0.5834127740705434,
+          "auroc": 0.5047341309023552,
+          "ece": 0.02425402275031812,
+          "nll": 0.678994240668213,
+          "brier_score": 0.24294309199099948,
+          "mean_gate_g": 0.5044549107551575,
+          "std_gate_g": 0.0054985652677714825
+        },
+        {
+          "macro_f1": 0.5079548163356324,
+          "offensive_f1": 0.6228748068006182,
+          "offensive_recall": 0.6277258566978193,
+          "offensive_precision": 0.6180981595092024,
+          "accuracy": 0.5347950428979981,
+          "auroc": 0.5195507742236714,
+          "ece": 0.01621837838702926,
+          "nll": 0.688267606638021,
+          "brier_score": 0.24756973003501148,
+          "mean_gate_g": 0.5016317367553711,
+          "std_gate_g": 0.0029995234217494726
+        },
+        {
+          "macro_f1": 0.47969137503444476,
+          "offensive_f1": 0.7172774869109948,
+          "offensive_recall": 0.8535825545171339,
+          "offensive_precision": 0.618510158013544,
+          "accuracy": 0.5881792183031459,
+          "auroc": 0.5131537654902141,
+          "ece": 0.034396591330847416,
+          "nll": 0.6781827470095962,
+          "brier_score": 0.24258902606617805,
+          "mean_gate_g": 0.525584876537323,
+          "std_gate_g": 0.0030257946345955133
+        }
+      ],
+      "CalibratedCascade": [
+        {
+          "macro_f1": 0.44205998658742457,
+          "offensive_f1": 0.7228915662650602,
+          "offensive_recall": 0.8878504672897196,
+          "offensive_precision": 0.6096256684491979,
+          "accuracy": 0.5834127740705434,
+          "auroc": 0.5047341309023552,
+          "ece": 0.024254024365500518,
+          "nll": 0.678994239424107,
+          "brier_score": 0.2429430913832624,
+          "escalation_rate": 1.0,
+          "early_exit_rate": 0.0,
+          "early_exit_fnr": 0.0,
+          "abstention_rate": 0.8674928503336511,
+          "selective_macro_f1": 0.3794642857142857,
+          "mean_stage1_conf": 0.5759343044329156,
+          "mean_stage2_conf": 0.560334637419136
+        },
+        {
+          "macro_f1": 0.5079548163356324,
+          "offensive_f1": 0.6228748068006182,
+          "offensive_recall": 0.6277258566978193,
+          "offensive_precision": 0.6180981595092024,
+          "accuracy": 0.5347950428979981,
+          "auroc": 0.5195526877769868,
+          "ece": 0.016218377880894443,
+          "nll": 0.6882676063014032,
+          "brier_score": 0.24756972986206416,
+          "escalation_rate": 1.0,
+          "early_exit_rate": 0.0,
+          "early_exit_fnr": 0.0,
+          "abstention_rate": 1.0,
+          "selective_macro_f1": 0.5079548163356324,
+          "mean_stage1_conf": 0.5673381875569584,
+          "mean_stage2_conf": 0.5185766650171036
+        },
+        {
+          "macro_f1": 0.47969137503444476,
+          "offensive_f1": 0.7172774869109948,
+          "offensive_recall": 0.8535825545171339,
+          "offensive_precision": 0.618510158013544,
+          "accuracy": 0.5881792183031459,
+          "auroc": 0.5131537654902141,
+          "ece": 0.03439659529063504,
+          "nll": 0.6781827488957722,
+          "brier_score": 0.24258902695540854,
+          "escalation_rate": 1.0,
+          "early_exit_rate": 0.0,
+          "early_exit_fnr": 0.0,
+          "abstention_rate": 0.8474737845567207,
+          "selective_macro_f1": 0.4103711503027112,
+          "mean_stage1_conf": 0.5218913645511551,
+          "mean_stage2_conf": 0.5561370386366324
+        }
+      ]
+    },
+    "Image Blur+Dark": {
+      "TextOnly": [
+        {
+          "macro_f1": 0.48331162759634005,
+          "offensive_f1": 0.6690042075736325,
+          "offensive_recall": 0.7429906542056075,
+          "offensive_precision": 0.6084183673469388,
+          "accuracy": 0.550047664442326,
+          "auroc": 0.5053081968969819,
+          "ece": 0.01258308533490325,
+          "nll": 0.6847329647582425,
+          "brier_score": 0.245818299822418,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.5111928943664651,
+          "offensive_f1": 0.6141732283464567,
+          "offensive_recall": 0.6074766355140186,
+          "offensive_precision": 0.6210191082802548,
+          "accuracy": 0.5328884652049571,
+          "auroc": 0.5061578145690295,
+          "ece": 0.26939810426567323,
+          "nll": 1.1305092654109405,
+          "brier_score": 0.34104025869118343,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.49695290341842063,
+          "offensive_f1": 0.5779967159277504,
+          "offensive_recall": 0.5482866043613707,
+          "offensive_precision": 0.6111111111111112,
+          "accuracy": 0.5100095328884652,
+          "auroc": 0.5065826234050533,
+          "ece": 0.10515759195652999,
+          "nll": 0.7281444501339509,
+          "brier_score": 0.2648464478763163,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        }
+      ],
+      "ImageOnly": [
+        {
+          "macro_f1": 0.4967790570175439,
+          "offensive_f1": 0.631578947368421,
+          "offensive_recall": 0.6542056074766355,
+          "offensive_precision": 0.6104651162790697,
+          "accuracy": 0.5328884652049571,
+          "auroc": 0.49847298445429283,
+          "ece": 0.22660072355773536,
+          "nll": 0.933827136727895,
+          "brier_score": 0.3130104120432884,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.4956951182203575,
+          "offensive_f1": 0.623574144486692,
+          "offensive_recall": 0.6386292834890965,
+          "offensive_precision": 0.6092124814264487,
+          "accuracy": 0.5281220209723546,
+          "auroc": 0.46549863372293276,
+          "ece": 0.32874809475992395,
+          "nll": 1.4327332404622588,
+          "brier_score": 0.3802241742478151,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.4921609534735873,
+          "offensive_f1": 0.5284697508896797,
+          "offensive_recall": 0.46261682242990654,
+          "offensive_precision": 0.6161825726141079,
+          "accuracy": 0.4947569113441373,
+          "auroc": 0.5192733089929352,
+          "ece": 0.0809285377779952,
+          "nll": 0.7048088520880175,
+          "brier_score": 0.255488992962092,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        }
+      ],
+      "NaiveConcat": [
+        {
+          "macro_f1": 0.498782247209394,
+          "offensive_f1": 0.5737976782752903,
+          "offensive_recall": 0.5389408099688473,
+          "offensive_precision": 0.6134751773049646,
+          "accuracy": 0.5100095328884652,
+          "auroc": 0.5064371933530811,
+          "ece": 0.39381954192656554,
+          "nll": 2.174142743496606,
+          "brier_score": 0.42129253437780245,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.47743169036999067,
+          "offensive_f1": 0.5979860573199071,
+          "offensive_recall": 0.6012461059190031,
+          "offensive_precision": 0.5947611710323575,
+          "accuracy": 0.5052430886558628,
+          "auroc": 0.4808969972521375,
+          "ece": 0.37571731022759436,
+          "nll": 1.8697260498895614,
+          "brier_score": 0.40812000139042226,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.4934898434898435,
+          "offensive_f1": 0.5606060606060606,
+          "offensive_recall": 0.5186915887850467,
+          "offensive_precision": 0.6098901098901099,
+          "accuracy": 0.5023832221163013,
+          "auroc": 0.5017834316899739,
+          "ece": 0.308975042206292,
+          "nll": 1.2117289854022644,
+          "brier_score": 0.364124762752986,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        }
+      ],
+      "BCIM_NoModDrop": [
+        {
+          "macro_f1": 0.49715529570779704,
+          "offensive_f1": 0.6347305389221557,
+          "offensive_recall": 0.660436137071651,
+          "offensive_precision": 0.6109510086455331,
+          "accuracy": 0.5347950428979981,
+          "auroc": 0.48291005533996184,
+          "ece": 0.3812169387597555,
+          "nll": 1.9727913656457012,
+          "brier_score": 0.4055201006531865,
+          "mean_gate_g": 0.509413480758667,
+          "std_gate_g": 0.008928940631449223
+        },
+        {
+          "macro_f1": 0.5113445614373258,
+          "offensive_f1": 0.6618075801749271,
+          "offensive_recall": 0.7071651090342679,
+          "offensive_precision": 0.6219178082191781,
+          "accuracy": 0.55767397521449,
+          "auroc": 0.5332078042358416,
+          "ece": 0.2876362467133447,
+          "nll": 1.1603878079044945,
+          "brier_score": 0.33661083882253,
+          "mean_gate_g": 0.5307300686836243,
+          "std_gate_g": 0.006911671254783869
+        },
+        {
+          "macro_f1": 0.4911110865170363,
+          "offensive_f1": 0.5527210884353742,
+          "offensive_recall": 0.5062305295950156,
+          "offensive_precision": 0.6086142322097379,
+          "accuracy": 0.49857006673021925,
+          "auroc": 0.4882048573637358,
+          "ece": 0.250162778940723,
+          "nll": 0.9577361919629546,
+          "brier_score": 0.333166079017878,
+          "mean_gate_g": 0.556581437587738,
+          "std_gate_g": 0.005914060398936272
+        }
+      ],
+      "BCIM_Full": [
+        {
+          "macro_f1": 0.4867948264662594,
+          "offensive_f1": 0.6614509246088194,
+          "offensive_recall": 0.7242990654205608,
+          "offensive_precision": 0.6086387434554974,
+          "accuracy": 0.546234509056244,
+          "auroc": 0.4872021554264545,
+          "ece": 0.008014917913451413,
+          "nll": 0.6884032592858904,
+          "brier_score": 0.2476346436735865,
+          "mean_gate_g": 0.508080244064331,
+          "std_gate_g": 0.006161241326481104
+        },
+        {
+          "macro_f1": 0.5110148296101332,
+          "offensive_f1": 0.5539000876424189,
+          "offensive_recall": 0.49221183800623053,
+          "offensive_precision": 0.6332665330661322,
+          "accuracy": 0.5147759771210677,
+          "auroc": 0.5427717437063231,
+          "ece": 0.023219875970036746,
+          "nll": 0.6901625046112514,
+          "brier_score": 0.24851231096326423,
+          "mean_gate_g": 0.5024211406707764,
+          "std_gate_g": 0.003120425157248974
+        },
+        {
+          "macro_f1": 0.5133726366850764,
+          "offensive_f1": 0.5472370766488414,
+          "offensive_recall": 0.4781931464174455,
+          "offensive_precision": 0.6395833333333333,
+          "accuracy": 0.5157292659675882,
+          "auroc": 0.5364531906587982,
+          "ece": 0.02534578293135784,
+          "nll": 0.6930634006052655,
+          "brier_score": 0.24991458521968904,
+          "mean_gate_g": 0.5251010060310364,
+          "std_gate_g": 0.0031794547103345394
+        }
+      ],
+      "CalibratedCascade": [
+        {
+          "macro_f1": 0.4867948264662594,
+          "offensive_f1": 0.6614509246088194,
+          "offensive_recall": 0.7242990654205608,
+          "offensive_precision": 0.6086387434554974,
+          "accuracy": 0.546234509056244,
+          "auroc": 0.4872021554264545,
+          "ece": 0.00801491784902973,
+          "nll": 0.688403256710527,
+          "brier_score": 0.24763464239826474,
+          "escalation_rate": 1.0,
+          "early_exit_rate": 0.0,
+          "early_exit_fnr": 0.0,
+          "abstention_rate": 0.9618684461391802,
+          "selective_macro_f1": 0.3548387096774194,
+          "mean_stage1_conf": 0.5584168042644249,
+          "mean_stage2_conf": 0.5429008757481653
+        },
+        {
+          "macro_f1": 0.5110148296101332,
+          "offensive_f1": 0.5539000876424189,
+          "offensive_recall": 0.49221183800623053,
+          "offensive_precision": 0.6332665330661322,
+          "accuracy": 0.5147759771210677,
+          "auroc": 0.5427717437063231,
+          "ece": 0.02321987602118778,
+          "nll": 0.690162505134681,
+          "brier_score": 0.24851231122328316,
+          "escalation_rate": 1.0,
+          "early_exit_rate": 0.0,
+          "early_exit_fnr": 0.0,
+          "abstention_rate": 1.0,
+          "selective_macro_f1": 0.5110148296101332,
+          "mean_stage1_conf": 0.5482741620271759,
+          "mean_stage2_conf": 0.5151586911328672
+        },
+        {
+          "macro_f1": 0.5133726366850764,
+          "offensive_f1": 0.5472370766488414,
+          "offensive_recall": 0.4781931464174455,
+          "offensive_precision": 0.6395833333333333,
+          "accuracy": 0.5157292659675882,
+          "auroc": 0.5364531906587982,
+          "ece": 0.025345783981100968,
+          "nll": 0.6930633992210066,
+          "brier_score": 0.24991458453031512,
+          "escalation_rate": 1.0,
+          "early_exit_rate": 0.0,
+          "early_exit_fnr": 0.0,
+          "abstention_rate": 0.9294566253574833,
+          "selective_macro_f1": 0.46376811594202894,
+          "mean_stage1_conf": 0.5175119367275912,
+          "mean_stage2_conf": 0.5410750499486892
+        }
+      ]
+    },
+    "Conflicting Inputs": {
+      "TextOnly": [
+        {
+          "macro_f1": 0.48331162759634005,
+          "offensive_f1": 0.6690042075736325,
+          "offensive_recall": 0.7429906542056075,
+          "offensive_precision": 0.6084183673469388,
+          "accuracy": 0.550047664442326,
+          "auroc": 0.5053081968969819,
+          "ece": 0.01258308533490325,
+          "nll": 0.6847329647582425,
+          "brier_score": 0.245818299822418,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.5111928943664651,
+          "offensive_f1": 0.6141732283464567,
+          "offensive_recall": 0.6074766355140186,
+          "offensive_precision": 0.6210191082802548,
+          "accuracy": 0.5328884652049571,
+          "auroc": 0.5061578145690295,
+          "ece": 0.26939810426567323,
+          "nll": 1.1305092654109405,
+          "brier_score": 0.34104025869118343,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.49695290341842063,
+          "offensive_f1": 0.5779967159277504,
+          "offensive_recall": 0.5482866043613707,
+          "offensive_precision": 0.6111111111111112,
+          "accuracy": 0.5100095328884652,
+          "auroc": 0.5065826234050533,
+          "ece": 0.10515759195652999,
+          "nll": 0.7281444501339509,
+          "brier_score": 0.2648464478763163,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        }
+      ],
+      "ImageOnly": [
+        {
+          "macro_f1": 0.5191449935328529,
+          "offensive_f1": 0.6429112964366944,
+          "offensive_recall": 0.660436137071651,
+          "offensive_precision": 0.6262924667651403,
+          "accuracy": 0.5510009532888466,
+          "auroc": 0.5331963229159491,
+          "ece": 0.20407801221841296,
+          "nll": 0.9083108144896728,
+          "brier_score": 0.301927071965081,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.4855071408106678,
+          "offensive_f1": 0.6159695817490495,
+          "offensive_recall": 0.6308411214953271,
+          "offensive_precision": 0.6017830609212481,
+          "accuracy": 0.5185891325071497,
+          "auroc": 0.48082236867283595,
+          "ece": 0.33050461895472005,
+          "nll": 1.4172130981339677,
+          "brier_score": 0.37486333981584014,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.5036480688705931,
+          "offensive_f1": 0.5897644191714053,
+          "offensive_recall": 0.5654205607476636,
+          "offensive_precision": 0.6162988115449916,
+          "accuracy": 0.5185891325071497,
+          "auroc": 0.5178496253262608,
+          "ece": 0.07508858210195007,
+          "nll": 0.7026778744167792,
+          "brier_score": 0.25443267724465835,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        }
+      ],
+      "NaiveConcat": [
+        {
+          "macro_f1": 0.48582003720599926,
+          "offensive_f1": 0.6098310291858678,
+          "offensive_recall": 0.618380062305296,
+          "offensive_precision": 0.6015151515151516,
+          "accuracy": 0.5157292659675882,
+          "auroc": 0.49045710961598815,
+          "ece": 0.3792365522704654,
+          "nll": 2.006790800440471,
+          "brier_score": 0.4057791186971642,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.4753554129090694,
+          "offensive_f1": 0.6208955223880597,
+          "offensive_recall": 0.6479750778816199,
+          "offensive_precision": 0.5959885386819485,
+          "accuracy": 0.5157292659675882,
+          "auroc": 0.4560648158779,
+          "ece": 0.3581231960305937,
+          "nll": 1.7685047832237417,
+          "brier_score": 0.4003829504125311,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        },
+        {
+          "macro_f1": 0.48062267972921074,
+          "offensive_f1": 0.5771704180064309,
+          "offensive_recall": 0.559190031152648,
+          "offensive_precision": 0.5963455149501661,
+          "accuracy": 0.49857006673021925,
+          "auroc": 0.48359702098019847,
+          "ece": 0.2793726736071073,
+          "nll": 1.0509782677971842,
+          "brier_score": 0.34389266466176194,
+          "mean_gate_g": NaN,
+          "std_gate_g": NaN
+        }
+      ],
+      "BCIM_NoModDrop": [
+        {
+          "macro_f1": 0.4708333931588343,
+          "offensive_f1": 0.5898832684824903,
+          "offensive_recall": 0.5903426791277259,
+          "offensive_precision": 0.5894245723172629,
+          "accuracy": 0.49761677788369874,
+          "auroc": 0.48067502506754844,
+          "ece": 0.4033668472578604,
+          "nll": 1.9025076792349922,
+          "brier_score": 0.4218389807731148,
+          "mean_gate_g": 0.508719801902771,
+          "std_gate_g": 0.009397418238222599
+        },
+        {
+          "macro_f1": 0.5139698514120702,
+          "offensive_f1": 0.6446280991735537,
+          "offensive_recall": 0.6682242990654206,
+          "offensive_precision": 0.6226415094339622,
+          "accuracy": 0.5490943755958055,
+          "auroc": 0.520536254181114,
+          "ece": 0.2779473250942017,
+          "nll": 1.1400379492237338,
+          "brier_score": 0.33898594488008577,
+          "mean_gate_g": 0.5335032343864441,
+          "std_gate_g": 0.006358735729008913
+        },
+        {
+          "macro_f1": 0.49098119269125223,
+          "offensive_f1": 0.5671641791044776,
+          "offensive_recall": 0.5327102803738317,
+          "offensive_precision": 0.6063829787234043,
+          "accuracy": 0.5023832221163013,
+          "auroc": 0.4768804488430657,
+          "ece": 0.24033622303400526,
+          "nll": 0.94684326824115,
+          "brier_score": 0.33015476200326216,
+          "mean_gate_g": 0.5591049790382385,
+          "std_gate_g": 0.00600942550227046
+        }
+      ],
+      "BCIM_Full": [
+        {
+          "macro_f1": 0.4727310390627142,
+          "offensive_f1": 0.6436285097192225,
+          "offensive_recall": 0.6962616822429907,
+          "offensive_precision": 0.5983935742971888,
+          "accuracy": 0.5281220209723546,
+          "auroc": 0.4855909435348687,
+          "ece": 0.013519397909238957,
+          "nll": 0.6891555755361625,
+          "brier_score": 0.24800647915884974,
+          "mean_gate_g": 0.5045217275619507,
+          "std_gate_g": 0.0056874011643230915
+        },
+        {
+          "macro_f1": 0.5215871085436303,
+          "offensive_f1": 0.5886287625418061,
+          "offensive_recall": 0.5482866043613707,
+          "offensive_precision": 0.6353790613718412,
+          "accuracy": 0.5309818875119161,
+          "auroc": 0.5228784434391911,
+          "ece": 0.014005034252844998,
+          "nll": 0.6907325148450247,
+          "brier_score": 0.24879874449135997,
+          "mean_gate_g": 0.5028247237205505,
+          "std_gate_g": 0.003161492757499218
+        },
+        {
+          "macro_f1": 0.5138357291824813,
+          "offensive_f1": 0.6598240469208211,
+          "offensive_recall": 0.7009345794392523,
+          "offensive_precision": 0.6232686980609419,
+          "accuracy": 0.55767397521449,
+          "auroc": 0.5261697551417178,
+          "ece": 0.01438267538954351,
+          "nll": 0.683816994957923,
+          "brier_score": 0.24538757090591476,
+          "mean_gate_g": 0.5265271067619324,
+          "std_gate_g": 0.0033012020867317915
+        }
+      ],
+      "CalibratedCascade": [
+        {
+          "macro_f1": 0.4727310390627142,
+          "offensive_f1": 0.6436285097192225,
+          "offensive_recall": 0.6962616822429907,
+          "offensive_precision": 0.5983935742971888,
+          "accuracy": 0.5281220209723546,
+          "auroc": 0.4855909435348687,
+          "ece": 0.013519396483475516,
+          "nll": 0.6891555752384482,
+          "brier_score": 0.2480064790150911,
+          "escalation_rate": 1.0,
+          "early_exit_rate": 0.0,
+          "early_exit_fnr": 0.0,
+          "abstention_rate": 0.9694947569113441,
+          "selective_macro_f1": 0.4340136054421769,
+          "mean_stage1_conf": 0.5584168042644249,
+          "mean_stage2_conf": 0.5416414174558302
+        },
+        {
+          "macro_f1": 0.5215871085436303,
+          "offensive_f1": 0.5886287625418061,
+          "offensive_recall": 0.5482866043613707,
+          "offensive_precision": 0.6353790613718412,
+          "accuracy": 0.5309818875119161,
+          "auroc": 0.5228784434391911,
+          "ece": 0.014005036102408119,
+          "nll": 0.6907325148088269,
+          "brier_score": 0.2487987444724057,
+          "escalation_rate": 1.0,
+          "early_exit_rate": 0.0,
+          "early_exit_fnr": 0.0,
+          "abstention_rate": 1.0,
+          "selective_macro_f1": 0.5215871085436303,
+          "mean_stage1_conf": 0.5482741620271759,
+          "mean_stage2_conf": 0.516976851409508
+        },
+        {
+          "macro_f1": 0.5138357291824813,
+          "offensive_f1": 0.6598240469208211,
+          "offensive_recall": 0.7009345794392523,
+          "offensive_precision": 0.6232686980609419,
+          "accuracy": 0.55767397521449,
+          "auroc": 0.5261697551417178,
+          "ece": 0.014382677019329621,
+          "nll": 0.6838169943206811,
+          "brier_score": 0.2453875706184243,
+          "escalation_rate": 1.0,
+          "early_exit_rate": 0.0,
+          "early_exit_fnr": 0.0,
+          "abstention_rate": 0.9323164918970448,
+          "selective_macro_f1": 0.4583460482148306,
+          "mean_stage1_conf": 0.5175119367275912,
+          "mean_stage2_conf": 0.5432912981951604
+        }
+      ]
+    }
+  },
+  "aggregated": {
+    "Clean": {
+      "TextOnly": {
+        "macro_f1": {
+          "mean": 0.4971524751270753,
+          "std": 0.011383354245765793,
+          "values": [
+            0.48331162759634005,
+            0.5111928943664651,
+            0.49695290341842063
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6203913839492798,
+          "std": 0.03741292092530351,
+          "values": [
+            0.6690042075736325,
+            0.6141732283464567,
+            0.5779967159277504
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.6329179646936657,
+          "std": 0.08149790459170154,
+          "values": [
+            0.7429906542056075,
+            0.6074766355140186,
+            0.5482866043613707
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6135161955794349,
+          "std": 0.005418055708583123,
+          "values": [
+            0.6084183673469388,
+            0.6210191082802548,
+            0.6111111111111112
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5309818875119161,
+          "std": 0.016401001462426366,
+          "values": [
+            0.550047664442326,
+            0.5328884652049571,
+            0.5100095328884652
+          ]
+        },
+        "auroc": {
+          "mean": 0.5060162116236883,
+          "std": 0.0005298297064251027,
+          "values": [
+            0.5053081968969819,
+            0.5061578145690295,
+            0.5065826234050533
+          ]
+        },
+        "ece": {
+          "mean": 0.12904626051903548,
+          "std": 0.10619632715359435,
+          "values": [
+            0.01258308533490325,
+            0.26939810426567323,
+            0.10515759195652999
+          ]
+        },
+        "nll": {
+          "mean": 0.8477955601010446,
+          "std": 0.20069283103484178,
+          "values": [
+            0.6847329647582425,
+            1.1305092654109405,
+            0.7281444501339509
+          ]
+        },
+        "brier_score": {
+          "mean": 0.28390166879663925,
+          "std": 0.04114309537814698,
+          "values": [
+            0.245818299822418,
+            0.34104025869118343,
+            0.2648464478763163
+          ]
+        },
+        "mean_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        },
+        "std_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        }
+      },
+      "ImageOnly": {
+        "macro_f1": {
+          "mean": 0.5168805433532753,
+          "std": 0.005501558343772742,
+          "values": [
+            0.5109776048879757,
+            0.5242214549674888,
+            0.5154425702043612
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.62707520235604,
+          "std": 0.019762870058142246,
+          "values": [
+            0.6368460955269143,
+            0.6448669201520912,
+            0.5995125913891145
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.6298026998961578,
+          "std": 0.03899960946669556,
+          "values": [
+            0.6542056074766355,
+            0.660436137071651,
+            0.5747663551401869
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6256281582896591,
+          "std": 0.00397823222286672,
+          "values": [
+            0.620384047267356,
+            0.6300148588410104,
+            0.6264855687606112
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5427391166190022,
+          "std": 0.01012861611090513,
+          "values": [
+            0.5433746425166825,
+            0.5548141086749285,
+            0.5300285986653956
+          ]
+        },
+        "auroc": {
+          "mean": 0.5098114256992762,
+          "std": 0.009161873904834424,
+          "values": [
+            0.5111828055753289,
+            0.4979678063790213,
+            0.5202836651434782
+          ]
+        },
+        "ece": {
+          "mean": 0.1956046860588314,
+          "std": 0.09746027175876422,
+          "values": [
+            0.2296050536140863,
+            0.29427964270263995,
+            0.06292936185976793
+          ]
+        },
+        "nll": {
+          "mean": 1.0033886008821187,
+          "std": 0.27819774538418496,
+          "values": [
+            0.9306807867054282,
+            1.3745949510308388,
+            0.7048900649100891
+          ]
+        },
+        "brier_score": {
+          "mean": 0.3063114727020774,
+          "std": 0.04091508127487591,
+          "values": [
+            0.30912924442673695,
+            0.3549536700995067,
+            0.25485150357998854
+          ]
+        },
+        "mean_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        },
+        "std_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        }
+      },
+      "NaiveConcat": {
+        "macro_f1": {
+          "mean": 0.5110446358740056,
+          "std": 0.008264406295339227,
+          "values": [
+            0.5127291907704663,
+            0.5001862552303068,
+            0.5202184616212435
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6086038300157377,
+          "std": 0.01398692988407599,
+          "values": [
+            0.6186374314800314,
+            0.6183500385505012,
+            0.5888240200166805
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.5965732087227414,
+          "std": 0.033261926018789134,
+          "values": [
+            0.6152647975077882,
+            0.6246105919003115,
+            0.5498442367601246
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6226710762392247,
+          "std": 0.008804114961932674,
+          "values": [
+            0.6220472440944882,
+            0.6122137404580152,
+            0.6337522441651705
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5312996504607562,
+          "std": 0.0032405589536655976,
+          "values": [
+            0.5357483317445186,
+            0.5281220209723546,
+            0.5300285986653956
+          ]
+        },
+        "auroc": {
+          "mean": 0.5092667008554859,
+          "std": 0.00599866345264306,
+          "values": [
+            0.5109665740506861,
+            0.5012189334619241,
+            0.5156145950538473
+          ]
+        },
+        "ece": {
+          "mean": 0.33330582695128447,
+          "std": 0.04459513984666365,
+          "values": [
+            0.3793943253484349,
+            0.34754397954681476,
+            0.27297917595860366
+          ]
+        },
+        "nll": {
+          "mean": 1.6637560928914794,
+          "std": 0.4118431394034055,
+          "values": [
+            2.099009910245686,
+            1.781297415211024,
+            1.1109609532177278
+          ]
+        },
+        "brier_score": {
+          "mean": 0.3802422005273278,
+          "std": 0.026866404728749526,
+          "values": [
+            0.40638365116393915,
+            0.3910497911784047,
+            0.34329315923963954
+          ]
+        },
+        "mean_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        },
+        "std_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        }
+      },
+      "BCIM_NoModDrop": {
+        "macro_f1": {
+          "mean": 0.5083539566628091,
+          "std": 0.0016754638918533562,
+          "values": [
+            0.5105880084827453,
+            0.5079206911119851,
+            0.5065531703936972
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6184599337842035,
+          "std": 0.01672266905288059,
+          "values": [
+            0.6276923076923077,
+            0.6326996197718631,
+            0.5949878738884398
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.6188992731048805,
+          "std": 0.03270615939361085,
+          "values": [
+            0.6355140186915887,
+            0.6479750778816199,
+            0.573208722741433
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6188919904214096,
+          "std": 0.0008394043386319133,
+          "values": [
+            0.6200607902735562,
+            0.6181277860326895,
+            0.6184873949579832
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5335239911026375,
+          "std": 0.007873855540746053,
+          "values": [
+            0.5386081982840801,
+            0.5395614871306006,
+            0.5224022878932316
+          ]
+        },
+        "auroc": {
+          "mean": 0.5090421772664765,
+          "std": 0.005847784145009055,
+          "values": [
+            0.5103178794767581,
+            0.5154806463217678,
+            0.5013280060009032
+          ]
+        },
+        "ece": {
+          "mean": 0.3011710799566146,
+          "std": 0.059292469016131694,
+          "values": [
+            0.3739262142528027,
+            0.30089632638587394,
+            0.2286906992311672
+          ]
+        },
+        "nll": {
+          "mean": 1.3977304678520328,
+          "std": 0.46699246354016605,
+          "values": [
+            2.0352037305115194,
+            1.228472333473095,
+            0.929515339571484
+          ]
+        },
+        "brier_score": {
+          "mean": 0.3591654158903744,
+          "std": 0.03454466757554013,
+          "values": [
+            0.4042314852009538,
+            0.35296603160869666,
+            0.3202987308614726
+          ]
+        },
+        "mean_gate_g": {
+          "mean": 0.5337912440299988,
+          "std": 0.0205597650368212,
+          "values": [
+            0.508726179599762,
+            0.5335620045661926,
+            0.5590855479240417
+          ]
+        },
+        "std_gate_g": {
+          "mean": 0.007612162424872319,
+          "std": 0.0012706954946473028,
+          "values": [
+            0.009302662685513496,
+            0.007294792216271162,
+            0.006239032372832298
+          ]
+        }
+      },
+      "BCIM_Full": {
+        "macro_f1": {
+          "mean": 0.5101234908188501,
+          "std": 0.0026496420110230868,
+          "values": [
+            0.5138324420677362,
+            0.5078067764520806,
+            0.5087312539367335
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6081637759307662,
+          "std": 0.044733633585558125,
+          "values": [
+            0.6533333333333333,
+            0.5472197705207414,
+            0.623938223938224
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.5996884735202492,
+          "std": 0.08589134005041356,
+          "values": [
+            0.6869158878504673,
+            0.48286604361370716,
+            0.6292834890965732
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6243096398605744,
+          "std": 0.005274813801691684,
+          "values": [
+            0.6228813559322034,
+            0.6313645621181263,
+            0.6186830015313936
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5335239911026374,
+          "std": 0.01758352123578887,
+          "values": [
+            0.553860819828408,
+            0.5109628217349858,
+            0.5357483317445186
+          ]
+        },
+        "auroc": {
+          "mean": 0.5209093970776214,
+          "std": 0.010795799864645942,
+          "values": [
+            0.5056430687271809,
+            0.5283741685610844,
+            0.5287109539445988
+          ]
+        },
+        "ece": {
+          "mean": 0.028896312591269693,
+          "std": 0.011283265758154533,
+          "values": [
+            0.019813670585903227,
+            0.04479973462789372,
+            0.022075532560012143
+          ]
+        },
+        "nll": {
+          "mean": 0.687647859233949,
+          "std": 0.0020498268717573185,
+          "values": [
+            0.6880859098910719,
+            0.6899105206347337,
+            0.6849471471760412
+          ]
+        },
+        "brier_score": {
+          "mean": 0.24725257250848964,
+          "std": 0.0010350927179381183,
+          "values": [
+            0.24748049933942684,
+            0.24839087201345628,
+            0.2458863461725858
+          ]
+        },
+        "mean_gate_g": {
+          "mean": 0.511300524075826,
+          "std": 0.010798194363919128,
+          "values": [
+            0.5045437812805176,
+            0.5028188228607178,
+            0.5265389680862427
+          ]
+        },
+        "std_gate_g": {
+          "mean": 0.0042853701549271745,
+          "std": 0.0015025403043691004,
+          "values": [
+            0.00641009584069252,
+            0.0032474331092089415,
+            0.003198581514880061
+          ]
+        }
+      },
+      "CalibratedCascade": {
+        "macro_f1": {
+          "mean": 0.5101234908188501,
+          "std": 0.0026496420110230868,
+          "values": [
+            0.5138324420677362,
+            0.5078067764520806,
+            0.5087312539367335
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6081637759307662,
+          "std": 0.044733633585558125,
+          "values": [
+            0.6533333333333333,
+            0.5472197705207414,
+            0.623938223938224
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.5996884735202492,
+          "std": 0.08589134005041356,
+          "values": [
+            0.6869158878504673,
+            0.48286604361370716,
+            0.6292834890965732
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6243096398605744,
+          "std": 0.005274813801691684,
+          "values": [
+            0.6228813559322034,
+            0.6313645621181263,
+            0.6186830015313936
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5335239911026374,
+          "std": 0.01758352123578887,
+          "values": [
+            0.553860819828408,
+            0.5109628217349858,
+            0.5357483317445186
+          ]
+        },
+        "auroc": {
+          "mean": 0.5209100349287265,
+          "std": 0.010794897880127323,
+          "values": [
+            0.5056449822804964,
+            0.5283741685610844,
+            0.5287109539445988
+          ]
+        },
+        "ece": {
+          "mean": 0.028896311119830875,
+          "std": 0.01128326669413131,
+          "values": [
+            0.019813669088948296,
+            0.04479973454813895,
+            0.02207552972240538
+          ]
+        },
+        "nll": {
+          "mean": 0.6876478605824666,
+          "std": 0.0020498262295969676,
+          "values": [
+            0.6880859105542677,
+            0.6899105216210198,
+            0.6849471495721122
+          ]
+        },
+        "brier_score": {
+          "mean": 0.24725257318478397,
+          "std": 0.0010350923876845225,
+          "values": [
+            0.24748049966161229,
+            0.24839087250567363,
+            0.245886347387066
+          ]
+        },
+        "escalation_rate": {
+          "mean": 1.0,
+          "std": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "early_exit_rate": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "early_exit_fnr": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "abstention_rate": {
+          "mean": 0.9466158245948523,
+          "std": 0.04522515888060298,
+          "values": [
+            0.9504289799809342,
+            1.0,
+            0.8894184938036225
+          ]
+        },
+        "selective_macro_f1": {
+          "mean": 0.46408985102060235,
+          "std": 0.038178490377708534,
+          "values": [
+            0.46967257112184646,
+            0.5078067764520806,
+            0.41479020548787987
+          ]
+        },
+        "mean_stage1_conf": {
+          "mean": 0.5414009676730641,
+          "std": 0.017392194561996747,
+          "values": [
+            0.5584168042644249,
+            0.5482741620271759,
+            0.5175119367275912
+          ]
+        },
+        "mean_stage2_conf": {
+          "mean": 0.5363796071864632,
+          "std": 0.012444156267114013,
+          "values": [
+            0.5427815066060973,
+            0.518981921912926,
+            0.5473753930403663
+          ]
+        }
+      }
+    },
+    "Missing Text": {
+      "TextOnly": {
+        "macro_f1": {
+          "mean": 0.34628232746949483,
+          "std": 0.047198925404533854,
+          "values": [
+            0.37965700768775873,
+            0.27953296703296704,
+            0.37965700768775873
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.5062093435836783,
+          "std": 0.35794405954800984,
+          "values": [
+            0.7593140153755175,
+            0.0,
+            0.7593140153755175
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.6666666666666666,
+          "std": 0.4714045207910317,
+          "values": [
+            1.0,
+            0.0,
+            1.0
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.40800762631077214,
+          "std": 0.2885049593401738,
+          "values": [
+            0.6120114394661582,
+            0.0,
+            0.6120114394661582
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5373371464887194,
+          "std": 0.10560539788931597,
+          "values": [
+            0.6120114394661582,
+            0.38798856053384173,
+            0.6120114394661582
+          ]
+        },
+        "auroc": {
+          "mean": 0.5002009230981194,
+          "std": 0.00028414817035442676,
+          "values": [
+            0.5,
+            0.5006027692943581,
+            0.5
+          ]
+        },
+        "ece": {
+          "mean": 0.15501611185691302,
+          "std": 0.15225345763876544,
+          "values": [
+            0.07488680567709571,
+            0.3681591973489983,
+            0.02200233254464501
+          ]
+        },
+        "nll": {
+          "mean": 0.7734125985658608,
+          "std": 0.14056839577468763,
+          "values": [
+            0.6792470808096263,
+            0.9721161089434974,
+            0.6688746059444584
+          ]
+        },
+        "brier_score": {
+          "mean": 0.284664547721226,
+          "std": 0.062493821077958936,
+          "values": [
+            0.24306147109323828,
+            0.37299463200431543,
+            0.2379375400661243
+          ]
+        },
+        "mean_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        },
+        "std_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        }
+      },
+      "ImageOnly": {
+        "macro_f1": {
+          "mean": 0.5168805433532753,
+          "std": 0.005501558343772742,
+          "values": [
+            0.5109776048879757,
+            0.5242214549674888,
+            0.5154425702043612
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.62707520235604,
+          "std": 0.019762870058142246,
+          "values": [
+            0.6368460955269143,
+            0.6448669201520912,
+            0.5995125913891145
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.6298026998961578,
+          "std": 0.03899960946669556,
+          "values": [
+            0.6542056074766355,
+            0.660436137071651,
+            0.5747663551401869
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6256281582896591,
+          "std": 0.00397823222286672,
+          "values": [
+            0.620384047267356,
+            0.6300148588410104,
+            0.6264855687606112
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5427391166190022,
+          "std": 0.01012861611090513,
+          "values": [
+            0.5433746425166825,
+            0.5548141086749285,
+            0.5300285986653956
+          ]
+        },
+        "auroc": {
+          "mean": 0.5098114256992762,
+          "std": 0.009161873904834424,
+          "values": [
+            0.5111828055753289,
+            0.4979678063790213,
+            0.5202836651434782
+          ]
+        },
+        "ece": {
+          "mean": 0.1956046860588314,
+          "std": 0.09746027175876422,
+          "values": [
+            0.2296050536140863,
+            0.29427964270263995,
+            0.06292936185976793
+          ]
+        },
+        "nll": {
+          "mean": 1.0033886008821187,
+          "std": 0.27819774538418496,
+          "values": [
+            0.9306807867054282,
+            1.3745949510308388,
+            0.7048900649100891
+          ]
+        },
+        "brier_score": {
+          "mean": 0.3063114727020774,
+          "std": 0.04091508127487591,
+          "values": [
+            0.30912924442673695,
+            0.3549536700995067,
+            0.25485150357998854
+          ]
+        },
+        "mean_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        },
+        "std_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        }
+      },
+      "NaiveConcat": {
+        "macro_f1": {
+          "mean": 0.475034179882327,
+          "std": 0.02207478126639793,
+          "values": [
+            0.4557133131757938,
+            0.46345851109277436,
+            0.5059307153784128
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6828846146877171,
+          "std": 0.059857520042647286,
+          "values": [
+            0.7327858496525584,
+            0.7171521035598706,
+            0.5987158908507223
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.7824506749740395,
+          "std": 0.14340560928068208,
+          "values": [
+            0.9034267912772586,
+            0.8629283489096573,
+            0.5809968847352025
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.615808585968513,
+          "std": 0.001695356818882461,
+          "values": [
+            0.6163655685441021,
+            0.6135105204872646,
+            0.6175496688741722
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5678423895773753,
+          "std": 0.03192529414072169,
+          "values": [
+            0.5967588179218303,
+            0.5834127740705434,
+            0.5233555767397522
+          ]
+        },
+        "auroc": {
+          "mean": 0.4987249356408235,
+          "std": 0.017140564880147764,
+          "values": [
+            0.47524818786501033,
+            0.5052354818709959,
+            0.5156911371864643
+          ]
+        },
+        "ece": {
+          "mean": 0.25579065959068653,
+          "std": 0.06668944946269287,
+          "values": [
+            0.3241546661994203,
+            0.27787583992613196,
+            0.16534147264650742
+          ]
+        },
+        "nll": {
+          "mean": 1.2327942372592002,
+          "std": 0.35635654698413516,
+          "values": [
+            1.6696375314752794,
+            1.2319982666958125,
+            0.7967469136065092
+          ]
+        },
+        "brier_score": {
+          "mean": 0.3242208164254948,
+          "std": 0.02937926482588059,
+          "values": [
+            0.3561580811018967,
+            0.33126783411734784,
+            0.2852365340572398
+          ]
+        },
+        "mean_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        },
+        "std_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        }
+      },
+      "BCIM_NoModDrop": {
+        "macro_f1": {
+          "mean": 0.506208634236915,
+          "std": 0.010441840949176873,
+          "values": [
+            0.5162994117400478,
+            0.49182621058937853,
+            0.5105002803813186
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6184976797330242,
+          "std": 0.02932445494826968,
+          "values": [
+            0.5919208573784006,
+            0.6042154566744731,
+            0.6593567251461988
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.6214953271028038,
+          "std": 0.059977275506515694,
+          "values": [
+            0.559190031152648,
+            0.602803738317757,
+            0.7024922118380063
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6185224883949632,
+          "std": 0.00961549128301078,
+          "values": [
+            0.6287215411558669,
+            0.6056338028169014,
+            0.6212121212121212
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5335239911026374,
+          "std": 0.01640715683943514,
+          "values": [
+            0.5281220209723546,
+            0.5166825548141086,
+            0.555767397521449
+          ]
+        },
+        "auroc": {
+          "mean": 0.5129802699896159,
+          "std": 0.009518617313411805,
+          "values": [
+            0.5189786217823601,
+            0.49954457431092947,
+            0.5204176138755578
+          ]
+        },
+        "ece": {
+          "mean": 0.29989783102645035,
+          "std": 0.06765855889558267,
+          "values": [
+            0.36768775525576447,
+            0.3244829126658674,
+            0.20752282515771908
+          ]
+        },
+        "nll": {
+          "mean": 1.3513047916249894,
+          "std": 0.4165850563417128,
+          "values": [
+            1.891382261169991,
+            1.2851089103407647,
+            0.8774232033642124
+          ]
+        },
+        "brier_score": {
+          "mean": 0.35598136399892955,
+          "std": 0.044368190877694655,
+          "values": [
+            0.40225598986464167,
+            0.369542808448042,
+            0.29614529368410486
+          ]
+        },
+        "mean_gate_g": {
+          "mean": 0.5264571905136108,
+          "std": 0.015406961829327638,
+          "values": [
+            0.5088143944740295,
+            0.5242056250572205,
+            0.5463515520095825
+          ]
+        },
+        "std_gate_g": {
+          "mean": 0.005164161169280608,
+          "std": 0.0007743512466783415,
+          "values": [
+            0.006235192995518446,
+            0.004430913366377354,
+            0.004826377145946026
+          ]
+        }
+      },
+      "BCIM_Full": {
+        "macro_f1": {
+          "mean": 0.467979751553316,
+          "std": 0.039753902184354734,
+          "values": [
+            0.5054826613327934,
+            0.48550098510652506,
+            0.41295560822062966
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6969114074158974,
+          "std": 0.03743224292028159,
+          "values": [
+            0.6704789135096497,
+            0.6704067321178121,
+            0.7498485766202302
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.8130841121495327,
+          "std": 0.10699018542725483,
+          "values": [
+            0.7305295950155763,
+            0.7445482866043613,
+            0.9641744548286605
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.61424114265921,
+          "std": 0.00406005070767475,
+          "values": [
+            0.619550858652576,
+            0.6096938775510204,
+            0.6134786917740337
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5729265967588179,
+          "std": 0.02385127931972695,
+          "values": [
+            0.5605338417540515,
+            0.551954242135367,
+            0.6062917063870352
+          ]
+        },
+        "auroc": {
+          "mean": 0.5161197731291188,
+          "std": 0.012386593151822627,
+          "values": [
+            0.4988097698378072,
+            0.5224478939432211,
+            0.5271016556063285
+          ]
+        },
+        "ece": {
+          "mean": 0.031144325510448653,
+          "std": 0.007461301969895954,
+          "values": [
+            0.0239427427772798,
+            0.028066086615688764,
+            0.04142414713837739
+          ]
+        },
+        "nll": {
+          "mean": 0.6811113522348352,
+          "std": 0.006762505553886225,
+          "values": [
+            0.687105354068889,
+            0.6845681237463602,
+            0.6716605788892568
+          ]
+        },
+        "brier_score": {
+          "mean": 0.24402503499000083,
+          "std": 0.0033416259642623093,
+          "values": [
+            0.24699105136260777,
+            0.24572820888977134,
+            0.2393558447176234
+          ]
+        },
+        "mean_gate_g": {
+          "mean": 0.5084915161132812,
+          "std": 0.0070709146428221455,
+          "values": [
+            0.5046171545982361,
+            0.5024450421333313,
+            0.5184123516082764
+          ]
+        },
+        "std_gate_g": {
+          "mean": 0.0030638876681526503,
+          "std": 0.0007738819825118987,
+          "values": [
+            0.004128269851207733,
+            0.002311111195012927,
+            0.0027522819582372904
+          ]
+        }
+      },
+      "CalibratedCascade": {
+        "macro_f1": {
+          "mean": 0.467979751553316,
+          "std": 0.039753902184354734,
+          "values": [
+            0.5054826613327934,
+            0.48550098510652506,
+            0.41295560822062966
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6969114074158974,
+          "std": 0.03743224292028159,
+          "values": [
+            0.6704789135096497,
+            0.6704067321178121,
+            0.7498485766202302
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.8130841121495327,
+          "std": 0.10699018542725483,
+          "values": [
+            0.7305295950155763,
+            0.7445482866043613,
+            0.9641744548286605
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.61424114265921,
+          "std": 0.00406005070767475,
+          "values": [
+            0.619550858652576,
+            0.6096938775510204,
+            0.6134786917740337
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5729265967588179,
+          "std": 0.02385127931972695,
+          "values": [
+            0.5605338417540515,
+            0.551954242135367,
+            0.6062917063870352
+          ]
+        },
+        "auroc": {
+          "mean": 0.5161197731291189,
+          "std": 0.012386832894809846,
+          "values": [
+            0.4988097698378072,
+            0.5224459803899056,
+            0.527103569159644
+          ]
+        },
+        "ece": {
+          "mean": 0.03114432663289987,
+          "std": 0.007461301922967416,
+          "values": [
+            0.023942743887708267,
+            0.028066087832511362,
+            0.04142414817847998
+          ]
+        },
+        "nll": {
+          "mean": 0.681111353482792,
+          "std": 0.006762506216806661,
+          "values": [
+            0.6871053560873706,
+            0.6845681251142793,
+            0.6716605792467256
+          ]
+        },
+        "brier_score": {
+          "mean": 0.24402503561784195,
+          "std": 0.0033416262795793964,
+          "values": [
+            0.24699105236356939,
+            0.2457282095665995,
+            0.239355844923357
+          ]
+        },
+        "escalation_rate": {
+          "mean": 1.0,
+          "std": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "early_exit_rate": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "early_exit_fnr": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "abstention_rate": {
+          "mean": 0.9428026692087702,
+          "std": 0.07230346604539029,
+          "values": [
+            0.9876072449952336,
+            1.0,
+            0.8408007626310772
+          ]
+        },
+        "selective_macro_f1": {
+          "mean": 0.43272110758962096,
+          "std": 0.03738897136256255,
+          "values": [
+            0.4090909090909091,
+            0.48550098510652506,
+            0.4035714285714286
+          ]
+        },
+        "mean_stage1_conf": {
+          "mean": 0.5356110657312579,
+          "std": 0.01628256008925983,
+          "values": [
+            0.5581847630598623,
+            0.5282617018323805,
+            0.5203867323015308
+          ]
+        },
+        "mean_stage2_conf": {
+          "mean": 0.5417822701259181,
+          "std": 0.01712773750748676,
+          "values": [
+            0.5365910978663431,
+            0.5238881543028556,
+            0.5648675582085553
+          ]
+        }
+      }
+    },
+    "Missing Image": {
+      "TextOnly": {
+        "macro_f1": {
+          "mean": 0.4971524751270753,
+          "std": 0.011383354245765793,
+          "values": [
+            0.48331162759634005,
+            0.5111928943664651,
+            0.49695290341842063
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6203913839492798,
+          "std": 0.03741292092530351,
+          "values": [
+            0.6690042075736325,
+            0.6141732283464567,
+            0.5779967159277504
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.6329179646936657,
+          "std": 0.08149790459170154,
+          "values": [
+            0.7429906542056075,
+            0.6074766355140186,
+            0.5482866043613707
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6135161955794349,
+          "std": 0.005418055708583123,
+          "values": [
+            0.6084183673469388,
+            0.6210191082802548,
+            0.6111111111111112
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5309818875119161,
+          "std": 0.016401001462426366,
+          "values": [
+            0.550047664442326,
+            0.5328884652049571,
+            0.5100095328884652
+          ]
+        },
+        "auroc": {
+          "mean": 0.5060162116236883,
+          "std": 0.0005298297064251027,
+          "values": [
+            0.5053081968969819,
+            0.5061578145690295,
+            0.5065826234050533
+          ]
+        },
+        "ece": {
+          "mean": 0.12904626051903548,
+          "std": 0.10619632715359435,
+          "values": [
+            0.01258308533490325,
+            0.26939810426567323,
+            0.10515759195652999
+          ]
+        },
+        "nll": {
+          "mean": 0.8477955601010446,
+          "std": 0.20069283103484178,
+          "values": [
+            0.6847329647582425,
+            1.1305092654109405,
+            0.7281444501339509
+          ]
+        },
+        "brier_score": {
+          "mean": 0.28390166879663925,
+          "std": 0.04114309537814698,
+          "values": [
+            0.245818299822418,
+            0.34104025869118343,
+            0.2648464478763163
+          ]
+        },
+        "mean_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        },
+        "std_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        }
+      },
+      "ImageOnly": {
+        "macro_f1": {
+          "mean": 0.37965700768775873,
+          "std": 0.0,
+          "values": [
+            0.37965700768775873,
+            0.37965700768775873,
+            0.37965700768775873
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.7593140153755175,
+          "std": 0.0,
+          "values": [
+            0.7593140153755175,
+            0.7593140153755175,
+            0.7593140153755175
+          ]
+        },
+        "offensive_recall": {
+          "mean": 1.0,
+          "std": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6120114394661582,
+          "std": 0.0,
+          "values": [
+            0.6120114394661582,
+            0.6120114394661582,
+            0.6120114394661582
+          ]
+        },
+        "accuracy": {
+          "mean": 0.6120114394661582,
+          "std": 0.0,
+          "values": [
+            0.6120114394661582,
+            0.6120114394661582,
+            0.6120114394661582
+          ]
+        },
+        "auroc": {
+          "mean": 0.4997990769018807,
+          "std": 0.0002841481703544006,
+          "values": [
+            0.49939723070564196,
+            0.5,
+            0.5
+          ]
+        },
+        "ece": {
+          "mean": 0.2006442930950678,
+          "std": 0.12567727440519325,
+          "values": [
+            0.13252865870414865,
+            0.37687229428323143,
+            0.09253192629782325
+          ]
+        },
+        "nll": {
+          "mean": 1.0492436766611213,
+          "std": 0.49740626438105046,
+          "values": [
+            0.7100204184683693,
+            1.752536084495206,
+            0.6851745270197884
+          ]
+        },
+        "brier_score": {
+          "mean": 0.29350634710500684,
+          "std": 0.060907877070542356,
+          "values": [
+            0.25501728287488973,
+            0.37948616362702575,
+            0.24601559481310498
+          ]
+        },
+        "mean_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        },
+        "std_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        }
+      },
+      "NaiveConcat": {
+        "macro_f1": {
+          "mean": 0.48007600263516964,
+          "std": 0.00448267490330923,
+          "values": [
+            0.4861635712103942,
+            0.47856443669511484,
+            0.4755
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.5787967920036934,
+          "std": 0.0117525187369655,
+          "values": [
+            0.566006600660066,
+            0.594383775351014,
+            0.576
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.5628245067497404,
+          "std": 0.02420881251687387,
+          "values": [
+            0.5342679127725857,
+            0.5934579439252337,
+            0.5607476635514018
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.596390716374269,
+          "std": 0.004012339770303023,
+          "values": [
+            0.6017543859649123,
+            0.5953125,
+            0.5921052631578947
+          ]
+        },
+        "accuracy": {
+          "mean": 0.49920559262789954,
+          "std": 0.003917644742910031,
+          "values": [
+            0.49857006673021925,
+            0.5042897998093422,
+            0.4947569113441373
+          ]
+        },
+        "auroc": {
+          "mean": 0.48763079136910914,
+          "std": 0.008190816492269243,
+          "values": [
+            0.49921161603404596,
+            0.48162223395868253,
+            0.4820585241145988
+          ]
+        },
+        "ece": {
+          "mean": 0.3647121588426164,
+          "std": 0.04220189330593252,
+          "values": [
+            0.4035173381404525,
+            0.38457938257057944,
+            0.30603975581681736
+          ]
+        },
+        "nll": {
+          "mean": 1.7127483839984279,
+          "std": 0.4307155230133285,
+          "values": [
+            2.1386480089358946,
+            1.8769337260241563,
+            1.1226634170352328
+          ]
+        },
+        "brier_score": {
+          "mean": 0.3978024923606509,
+          "std": 0.028035356937611052,
+          "values": [
+            0.4212106473084006,
+            0.41381150871235767,
+            0.3583853210611944
+          ]
+        },
+        "mean_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        },
+        "std_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        }
+      },
+      "BCIM_NoModDrop": {
+        "macro_f1": {
+          "mean": 0.4733258540210861,
+          "std": 0.02092479405639211,
+          "values": [
+            0.476965407364473,
+            0.4969390431231501,
+            0.44607311157563534
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.5362213228993087,
+          "std": 0.08091462731976193,
+          "values": [
+            0.6026133743274404,
+            0.583739837398374,
+            0.42231075697211157
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.5,
+          "std": 0.12187415976335547,
+          "values": [
+            0.6105919003115264,
+            0.559190031152648,
+            0.3302180685358255
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.5970067481604658,
+          "std": 0.010283700284741544,
+          "values": [
+            0.5948406676783005,
+            0.6105442176870748,
+            0.585635359116022
+          ]
+        },
+        "accuracy": {
+          "mean": 0.4887194153161742,
+          "std": 0.029498946209787536,
+          "values": [
+            0.5071496663489037,
+            0.5119161105815062,
+            0.4470924690181125
+          ]
+        },
+        "auroc": {
+          "mean": 0.48972804580281215,
+          "std": 0.014722528859127941,
+          "values": [
+            0.47069584452762014,
+            0.5065558336586374,
+            0.4919324592221789
+          ]
+        },
+        "ece": {
+          "mean": 0.3328707070958857,
+          "std": 0.034356191208364445,
+          "values": [
+            0.38132233728615084,
+            0.311783595626119,
+            0.3055061883753871
+          ]
+        },
+        "nll": {
+          "mean": 1.3628347334463928,
+          "std": 0.36921511158473375,
+          "values": [
+            1.8755765387397516,
+            1.1919131067602007,
+            1.021014554839226
+          ]
+        },
+        "brier_score": {
+          "mean": 0.3794112691633153,
+          "std": 0.02402197444923268,
+          "values": [
+            0.41315428347889793,
+            0.3659514512254222,
+            0.3591280727856257
+          ]
+        },
+        "mean_gate_g": {
+          "mean": 0.5241196155548096,
+          "std": 0.014453904137181273,
+          "values": [
+            0.5063135623931885,
+            0.524328887462616,
+            0.5417163968086243
+          ]
+        },
+        "std_gate_g": {
+          "mean": 0.0065755718387663364,
+          "std": 0.0010194021370065853,
+          "values": [
+            0.008007471449673176,
+            0.006004600320011377,
+            0.005714643746614456
+          ]
+        }
+      },
+      "BCIM_Full": {
+        "macro_f1": {
+          "mean": 0.4815477432248459,
+          "std": 0.03286990117814851,
+          "values": [
+            0.47496513301940557,
+            0.524690617146802,
+            0.4449874795083301
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.5083792982538502,
+          "std": 0.10468541909645483,
+          "values": [
+            0.5665584415584416,
+            0.597187758478081,
+            0.3613916947250281
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.4522326064382139,
+          "std": 0.1426535805696731,
+          "values": [
+            0.543613707165109,
+            0.5623052959501558,
+            0.2507788161993769
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6249320241537699,
+          "std": 0.023965437934078397,
+          "values": [
+            0.5915254237288136,
+            0.63668430335097,
+            0.6465863453815262
+          ]
+        },
+        "accuracy": {
+          "mean": 0.49475691134413724,
+          "std": 0.032026343791284696,
+          "values": [
+            0.4909437559580553,
+            0.5357483317445186,
+            0.45757864632983797
+          ]
+        },
+        "auroc": {
+          "mean": 0.5213399465735914,
+          "std": 0.024807927476693192,
+          "values": [
+            0.48634488354114525,
+            0.5409959662296111,
+            0.536678989950018
+          ]
+        },
+        "ece": {
+          "mean": 0.06175760182835843,
+          "std": 0.03772180800566715,
+          "values": [
+            0.04908439892036101,
+            0.023217208676388195,
+            0.11297119788832609
+          ]
+        },
+        "nll": {
+          "mean": 0.7035655690135267,
+          "std": 0.01397960318065256,
+          "values": [
+            0.6965225293278813,
+            0.6910889436006461,
+            0.7230852341120528
+          ]
+        },
+        "brier_score": {
+          "mean": 0.25504844009794353,
+          "std": 0.006772453177926513,
+          "values": [
+            0.25167612176102155,
+            0.24897123756887585,
+            0.2644979609639332
+          ]
+        },
+        "mean_gate_g": {
+          "mean": 0.5064055720965067,
+          "std": 0.005470092629208333,
+          "values": [
+            0.5029793977737427,
+            0.502112090587616,
+            0.5141252279281616
+          ]
+        },
+        "std_gate_g": {
+          "mean": 0.003395802341401577,
+          "std": 0.0009434498778618935,
+          "values": [
+            0.004721146076917648,
+            0.0025999220088124275,
+            0.002866338938474655
+          ]
+        }
+      },
+      "CalibratedCascade": {
+        "macro_f1": {
+          "mean": 0.4971524751270753,
+          "std": 0.011383354245765793,
+          "values": [
+            0.48331162759634005,
+            0.5111928943664651,
+            0.49695290341842063
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6203913839492798,
+          "std": 0.03741292092530351,
+          "values": [
+            0.6690042075736325,
+            0.6141732283464567,
+            0.5779967159277504
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.6329179646936657,
+          "std": 0.08149790459170154,
+          "values": [
+            0.7429906542056075,
+            0.6074766355140186,
+            0.5482866043613707
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6135161955794349,
+          "std": 0.005418055708583123,
+          "values": [
+            0.6084183673469388,
+            0.6210191082802548,
+            0.6111111111111112
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5309818875119161,
+          "std": 0.016401001462426366,
+          "values": [
+            0.550047664442326,
+            0.5328884652049571,
+            0.5100095328884652
+          ]
+        },
+        "auroc": {
+          "mean": 0.5060162116236883,
+          "std": 0.0005298297064251027,
+          "values": [
+            0.5053081968969819,
+            0.5061578145690295,
+            0.5065826234050533
+          ]
+        },
+        "ece": {
+          "mean": 0.017781874974366767,
+          "std": 0.013928987739444494,
+          "values": [
+            0.008369139822098852,
+            0.03747408126187546,
+            0.0075024038391259965
+          ]
+        },
+        "nll": {
+          "mean": 0.689497349248963,
+          "std": 0.004068351594660724,
+          "values": [
+            0.683749142292881,
+            0.6921574091818875,
+            0.6925854962721203
+          ]
+        },
+        "brier_score": {
+          "mean": 0.2481848031749494,
+          "std": 0.00201012543161244,
+          "values": [
+            0.2453451428296533,
+            0.2494899458646833,
+            0.24971932083051168
+          ]
+        },
+        "escalation_rate": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "early_exit_rate": {
+          "mean": 1.0,
+          "std": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "early_exit_fnr": {
+          "mean": 0.3670820353063344,
+          "std": 0.08149790459170152,
+          "values": [
+            0.2570093457943925,
+            0.3925233644859813,
+            0.4517133956386293
+          ]
+        },
+        "abstention_rate": {
+          "mean": 0.9062599300921512,
+          "std": 0.07151713861391991,
+          "values": [
+            0.8265014299332698,
+            0.892278360343184,
+            1.0
+          ]
+        },
+        "selective_macro_f1": {
+          "mean": 0.48335848885681615,
+          "std": 0.0662043841540313,
+          "values": [
+            0.396337066769216,
+            0.5567854963828118,
+            0.49695290341842063
+          ]
+        },
+        "mean_stage1_conf": {
+          "mean": 0.5414009676730641,
+          "std": 0.017392194561996747,
+          "values": [
+            0.5584168042644249,
+            0.5482741620271759,
+            0.5175119367275912
+          ]
+        },
+        "mean_stage2_conf": {
+          "mean": 0.541036373895865,
+          "std": 0.023696770848735758,
+          "values": [
+            0.5400281543669474,
+            0.5125311223605231,
+            0.5705498449601244
+          ]
+        }
+      }
+    },
+    "OCR Noise 15%": {
+      "TextOnly": {
+        "macro_f1": {
+          "mean": 0.47796339500645996,
+          "std": 0.014530417591352396,
+          "values": [
+            0.4583912372128932,
+            0.49317142304966827,
+            0.4823275247568184
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6716160554293115,
+          "std": 0.03990134692085125,
+          "values": [
+            0.7273885350318471,
+            0.6511627906976745,
+            0.636296840558413
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.7538940809968847,
+          "std": 0.09629645804407311,
+          "values": [
+            0.8894080996884736,
+            0.6978193146417445,
+            0.6744548286604362
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.609293753501935,
+          "std": 0.005390830476890081,
+          "values": [
+            0.615301724137931,
+            0.6103542234332425,
+            0.6022253129346314
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5541785827772482,
+          "std": 0.0273682275184423,
+          "values": [
+            0.5919923736892279,
+            0.5424213536701621,
+            0.5281220209723546
+          ]
+        },
+        "auroc": {
+          "mean": 0.49500945295337817,
+          "std": 0.00659136728313792,
+          "values": [
+            0.4873973378646276,
+            0.5034750128208072,
+            0.49415600817469973
+          ]
+        },
+        "ece": {
+          "mean": 0.13725871083107344,
+          "std": 0.09988502127833404,
+          "values": [
+            0.048888454531577745,
+            0.27688256049798615,
+            0.08600511746365644
+          ]
+        },
+        "nll": {
+          "mean": 0.8449731319572665,
+          "std": 0.21467267003700233,
+          "values": [
+            0.6810713975886739,
+            1.1482353160561052,
+            0.7056126822270206
+          ]
+        },
+        "brier_score": {
+          "mean": 0.2782272467794933,
+          "std": 0.040571073363965114,
+          "values": [
+            0.24399383419566267,
+            0.33521967360414984,
+            0.2554682325386674
+          ]
+        },
+        "mean_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        },
+        "std_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        }
+      },
+      "ImageOnly": {
+        "macro_f1": {
+          "mean": 0.5168805433532753,
+          "std": 0.005501558343772742,
+          "values": [
+            0.5109776048879757,
+            0.5242214549674888,
+            0.5154425702043612
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.62707520235604,
+          "std": 0.019762870058142246,
+          "values": [
+            0.6368460955269143,
+            0.6448669201520912,
+            0.5995125913891145
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.6298026998961578,
+          "std": 0.03899960946669556,
+          "values": [
+            0.6542056074766355,
+            0.660436137071651,
+            0.5747663551401869
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6256281582896591,
+          "std": 0.00397823222286672,
+          "values": [
+            0.620384047267356,
+            0.6300148588410104,
+            0.6264855687606112
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5427391166190022,
+          "std": 0.01012861611090513,
+          "values": [
+            0.5433746425166825,
+            0.5548141086749285,
+            0.5300285986653956
+          ]
+        },
+        "auroc": {
+          "mean": 0.5098114256992762,
+          "std": 0.009161873904834424,
+          "values": [
+            0.5111828055753289,
+            0.4979678063790213,
+            0.5202836651434782
+          ]
+        },
+        "ece": {
+          "mean": 0.1956046860588314,
+          "std": 0.09746027175876422,
+          "values": [
+            0.2296050536140863,
+            0.29427964270263995,
+            0.06292936185976793
+          ]
+        },
+        "nll": {
+          "mean": 1.0033886008821187,
+          "std": 0.27819774538418496,
+          "values": [
+            0.9306807867054282,
+            1.3745949510308388,
+            0.7048900649100891
+          ]
+        },
+        "brier_score": {
+          "mean": 0.3063114727020774,
+          "std": 0.04091508127487591,
+          "values": [
+            0.30912924442673695,
+            0.3549536700995067,
+            0.25485150357998854
+          ]
+        },
+        "mean_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        },
+        "std_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        }
+      },
+      "NaiveConcat": {
+        "macro_f1": {
+          "mean": 0.5055316384491645,
+          "std": 0.009627796553975583,
+          "values": [
+            0.5016342188473336,
+            0.49618214971834196,
+            0.5187785467818178
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6401795486258101,
+          "std": 0.017207780382526412,
+          "values": [
+            0.6408345752608048,
+            0.6609195402298851,
+            0.6187845303867403
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.6656282450674974,
+          "std": 0.043340886302615185,
+          "values": [
+            0.6697819314641744,
+            0.7165109034267912,
+            0.6105919003115264
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6182730158730159,
+          "std": 0.006324293982845533,
+          "values": [
+            0.6142857142857143,
+            0.6133333333333333,
+            0.6272
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5433746425166825,
+          "std": 0.004734561304655639,
+          "values": [
+            0.540514775977121,
+            0.550047664442326,
+            0.5395614871306006
+          ]
+        },
+        "auroc": {
+          "mean": 0.5251938429508524,
+          "std": 0.009019611177313439,
+          "values": [
+            0.5174650011098609,
+            0.5202702702702703,
+            0.5378462574724256
+          ]
+        },
+        "ece": {
+          "mean": 0.3168109233318834,
+          "std": 0.05260694383619629,
+          "values": [
+            0.36710223809292,
+            0.3391449832460354,
+            0.24418554865669467
+          ]
+        },
+        "nll": {
+          "mean": 1.549503577217613,
+          "std": 0.42639847787754703,
+          "values": [
+            2.011365631108638,
+            1.6543344827273836,
+            0.9828106178168169
+          ]
+        },
+        "brier_score": {
+          "mean": 0.3586708872046231,
+          "std": 0.030645521193138223,
+          "values": [
+            0.39031434849152696,
+            0.36849560801428227,
+            0.31720270510806
+          ]
+        },
+        "mean_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        },
+        "std_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        }
+      },
+      "BCIM_NoModDrop": {
+        "macro_f1": {
+          "mean": 0.49995966476344894,
+          "std": 0.012025418906889632,
+          "values": [
+            0.50548887467821,
+            0.5111229788221363,
+            0.4832671407900003
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6452311802311466,
+          "std": 0.02898441841216718,
+          "values": [
+            0.6718972895863052,
+            0.6588579795021962,
+            0.6049382716049383
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.6817237798546211,
+          "std": 0.052040361426067834,
+          "values": [
+            0.7336448598130841,
+            0.7009345794392523,
+            0.6105919003115264
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.613557394212041,
+          "std": 0.01004622226188796,
+          "values": [
+            0.6197368421052631,
+            0.6215469613259669,
+            0.599388379204893
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5430568795678424,
+          "std": 0.022143312856923218,
+          "values": [
+            0.561487130600572,
+            0.555767397521449,
+            0.5119161105815062
+          ]
+        },
+        "auroc": {
+          "mean": 0.5105028562972488,
+          "std": 0.0070652647528345325,
+          "values": [
+            0.5138235091506119,
+            0.5170038347608441,
+            0.5006812249802903
+          ]
+        },
+        "ece": {
+          "mean": 0.2967837090745611,
+          "std": 0.053139449555754795,
+          "values": [
+            0.3656330405239066,
+            0.28844599061986487,
+            0.23627209607991181
+          ]
+        },
+        "nll": {
+          "mean": 1.358335978661519,
+          "std": 0.47650988063063676,
+          "values": [
+            2.011525285127753,
+            1.1752693608310913,
+            0.8882132900257127
+          ]
+        },
+        "brier_score": {
+          "mean": 0.34684409523085663,
+          "std": 0.02995553206328429,
+          "values": [
+            0.3849496066508861,
+            0.34382188384582285,
+            0.31176079519586086
+          ]
+        },
+        "mean_gate_g": {
+          "mean": 0.5339757601420084,
+          "std": 0.01943826361864543,
+          "values": [
+            0.5108189582824707,
+            0.5327248573303223,
+            0.5583834648132324
+          ]
+        },
+        "std_gate_g": {
+          "mean": 0.007142030323545138,
+          "std": 0.0014796890270776645,
+          "values": [
+            0.009212021715939045,
+            0.006372686941176653,
+            0.005841382313519716
+          ]
+        }
+      },
+      "BCIM_Full": {
+        "macro_f1": {
+          "mean": 0.4931488053569333,
+          "std": 0.024765572921090176,
+          "values": [
+            0.46409704514858463,
+            0.5246156660927656,
+            0.49073370482944956
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6625126950424683,
+          "std": 0.03857396140157987,
+          "values": [
+            0.6980756469807564,
+            0.6089068825910932,
+            0.6805555555555556
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.7227414330218068,
+          "std": 0.0995910739136809,
+          "values": [
+            0.8193146417445483,
+            0.5856697819314641,
+            0.7632398753894081
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6187305514042607,
+          "std": 0.011110549829053603,
+          "values": [
+            0.608092485549133,
+            0.6340640809443507,
+            0.6140350877192983
+          ]
+        },
+        "accuracy": {
+          "mean": 0.555767397521449,
+          "std": 0.011623349957528976,
+          "values": [
+            0.5662535748331744,
+            0.5395614871306006,
+            0.561487130600572
+          ]
+        },
+        "auroc": {
+          "mean": 0.5054867952064214,
+          "std": 0.01684984963782819,
+          "values": [
+            0.4889090449838114,
+            0.5285999678523043,
+            0.4989513727831485
+          ]
+        },
+        "ece": {
+          "mean": 0.016910779218579766,
+          "std": 0.003162678564523712,
+          "values": [
+            0.015800585652443234,
+            0.021218129489624083,
+            0.013713622513671982
+          ]
+        },
+        "nll": {
+          "mean": 0.685224092355194,
+          "std": 0.0024196377372124023,
+          "values": [
+            0.6836464840315148,
+            0.6886425988104135,
+            0.6833831942236538
+          ]
+        },
+        "brier_score": {
+          "mean": 0.24606961271593172,
+          "std": 0.0011938550778613556,
+          "values": [
+            0.24526822841005766,
+            0.2477572673065984,
+            0.24518334243113904
+          ]
+        },
+        "mean_gate_g": {
+          "mean": 0.5109296441078186,
+          "std": 0.010742376986864612,
+          "values": [
+            0.5046912431716919,
+            0.5020526051521301,
+            0.5260450839996338
+          ]
+        },
+        "std_gate_g": {
+          "mean": 0.004046349553391337,
+          "std": 0.00122121513069628,
+          "values": [
+            0.005772609729319811,
+            0.0031377337872982025,
+            0.003228705143555999
+          ]
+        }
+      },
+      "CalibratedCascade": {
+        "macro_f1": {
+          "mean": 0.4931488053569333,
+          "std": 0.024765572921090176,
+          "values": [
+            0.46409704514858463,
+            0.5246156660927656,
+            0.49073370482944956
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6625126950424683,
+          "std": 0.03857396140157987,
+          "values": [
+            0.6980756469807564,
+            0.6089068825910932,
+            0.6805555555555556
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.7227414330218068,
+          "std": 0.0995910739136809,
+          "values": [
+            0.8193146417445483,
+            0.5856697819314641,
+            0.7632398753894081
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6187305514042607,
+          "std": 0.011110549829053603,
+          "values": [
+            0.608092485549133,
+            0.6340640809443507,
+            0.6140350877192983
+          ]
+        },
+        "accuracy": {
+          "mean": 0.555767397521449,
+          "std": 0.011623349957528976,
+          "values": [
+            0.5662535748331744,
+            0.5395614871306006,
+            0.561487130600572
+          ]
+        },
+        "auroc": {
+          "mean": 0.5054867952064214,
+          "std": 0.01684984963782819,
+          "values": [
+            0.4889090449838114,
+            0.5285999678523043,
+            0.4989513727831485
+          ]
+        },
+        "ece": {
+          "mean": 0.016910780641261256,
+          "std": 0.003162678097432034,
+          "values": [
+            0.015800587125983895,
+            0.02121813030761245,
+            0.013713624490187417
+          ]
+        },
+        "nll": {
+          "mean": 0.6852240927692574,
+          "std": 0.002419638969962411,
+          "values": [
+            0.683646482998105,
+            0.6886426009983525,
+            0.6833831943113147
+          ]
+        },
+        "brier_score": {
+          "mean": 0.2460696129187209,
+          "std": 0.0011938556961674344,
+          "values": [
+            0.24526822789598735,
+            0.2477572683933896,
+            0.24518334246678572
+          ]
+        },
+        "escalation_rate": {
+          "mean": 1.0,
+          "std": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "early_exit_rate": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "early_exit_fnr": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "abstention_rate": {
+          "mean": 0.9285033365109628,
+          "std": 0.05301406039855747,
+          "values": [
+            0.9122974261201144,
+            1.0,
+            0.8732125834127741
+          ]
+        },
+        "selective_macro_f1": {
+          "mean": 0.4517566736193091,
+          "std": 0.052120936839709225,
+          "values": [
+            0.425,
+            0.5246156660927656,
+            0.4056543547651619
+          ]
+        },
+        "mean_stage1_conf": {
+          "mean": 0.5465634237027602,
+          "std": 0.020852179715089073,
+          "values": [
+            0.5671706051072428,
+            0.5545280609996329,
+            0.5179916050014047
+          ]
+        },
+        "mean_stage2_conf": {
+          "mean": 0.5396543633518854,
+          "std": 0.015109007040122283,
+          "values": [
+            0.551652956766573,
+            0.518343356822988,
+            0.548966776466095
+          ]
+        }
+      }
+    },
+    "OCR Noise 30%": {
+      "TextOnly": {
+        "macro_f1": {
+          "mean": 0.4549888463202598,
+          "std": 0.02470153629550201,
+          "values": [
+            0.4212016495870851,
+            0.4795680055461675,
+            0.4641968838275268
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.7061033418336882,
+          "std": 0.022165312920208863,
+          "values": [
+            0.7373612823674476,
+            0.6884353741496598,
+            0.6925133689839572
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.842159916926272,
+          "std": 0.06360703148956824,
+          "values": [
+            0.9314641744548287,
+            0.7881619937694704,
+            0.8068535825545171
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6092908565976481,
+          "std": 0.0019680122713230195,
+          "values": [
+            0.610204081632653,
+            0.6111111111111112,
+            0.6065573770491803
+          ]
+        },
+        "accuracy": {
+          "mean": 0.572926596758818,
+          "std": 0.014850106699139363,
+          "values": [
+            0.5938989513822688,
+            0.563393708293613,
+            0.561487130600572
+          ]
+        },
+        "auroc": {
+          "mean": 0.4909406007536849,
+          "std": 0.0038689493815166494,
+          "values": [
+            0.48935490290630473,
+            0.4871983283198236,
+            0.49626857103492616
+          ]
+        },
+        "ece": {
+          "mean": 0.14163113312386177,
+          "std": 0.10414470083050653,
+          "values": [
+            0.060814562726861754,
+            0.28867285364432643,
+            0.07540598300039714
+          ]
+        },
+        "nll": {
+          "mean": 0.9064836781926289,
+          "std": 0.30305725017859075,
+          "values": [
+            0.6796911796789972,
+            1.3348234418963558,
+            0.7049364130025337
+          ]
+        },
+        "brier_score": {
+          "mean": 0.28029959613018113,
+          "std": 0.04536717897570471,
+          "values": [
+            0.24328164544497,
+            0.34419056005439136,
+            0.25342658289118214
+          ]
+        },
+        "mean_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        },
+        "std_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        }
+      },
+      "ImageOnly": {
+        "macro_f1": {
+          "mean": 0.5168805433532753,
+          "std": 0.005501558343772742,
+          "values": [
+            0.5109776048879757,
+            0.5242214549674888,
+            0.5154425702043612
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.62707520235604,
+          "std": 0.019762870058142246,
+          "values": [
+            0.6368460955269143,
+            0.6448669201520912,
+            0.5995125913891145
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.6298026998961578,
+          "std": 0.03899960946669556,
+          "values": [
+            0.6542056074766355,
+            0.660436137071651,
+            0.5747663551401869
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6256281582896591,
+          "std": 0.00397823222286672,
+          "values": [
+            0.620384047267356,
+            0.6300148588410104,
+            0.6264855687606112
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5427391166190022,
+          "std": 0.01012861611090513,
+          "values": [
+            0.5433746425166825,
+            0.5548141086749285,
+            0.5300285986653956
+          ]
+        },
+        "auroc": {
+          "mean": 0.5098114256992762,
+          "std": 0.009161873904834424,
+          "values": [
+            0.5111828055753289,
+            0.4979678063790213,
+            0.5202836651434782
+          ]
+        },
+        "ece": {
+          "mean": 0.1956046860588314,
+          "std": 0.09746027175876422,
+          "values": [
+            0.2296050536140863,
+            0.29427964270263995,
+            0.06292936185976793
+          ]
+        },
+        "nll": {
+          "mean": 1.0033886008821187,
+          "std": 0.27819774538418496,
+          "values": [
+            0.9306807867054282,
+            1.3745949510308388,
+            0.7048900649100891
+          ]
+        },
+        "brier_score": {
+          "mean": 0.3063114727020774,
+          "std": 0.04091508127487591,
+          "values": [
+            0.30912924442673695,
+            0.3549536700995067,
+            0.25485150357998854
+          ]
+        },
+        "mean_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        },
+        "std_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        }
+      },
+      "NaiveConcat": {
+        "macro_f1": {
+          "mean": 0.5008358026482427,
+          "std": 0.01595118258691844,
+          "values": [
+            0.49233712306096417,
+            0.48698846670194573,
+            0.5231818181818182
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6618298245863201,
+          "std": 0.018320699570731284,
+          "values": [
+            0.6704304869442484,
+            0.6786953504510757,
+            0.6363636363636364
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.7149532710280374,
+          "std": 0.05144118827206994,
+          "values": [
+            0.7398753894080997,
+            0.7616822429906542,
+            0.6433021806853583
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6181638051038753,
+          "std": 0.008075784624646979,
+          "values": [
+            0.6129032258064516,
+            0.6120150187734669,
+            0.6295731707317073
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5544963457260883,
+          "std": 0.003509806487825642,
+          "values": [
+            0.5548141086749285,
+            0.5586272640610105,
+            0.550047664442326
+          ]
+        },
+        "auroc": {
+          "mean": 0.5049739629178881,
+          "std": 0.012524487396392487,
+          "values": [
+            0.4873762887781579,
+            0.5120305096940612,
+            0.5155150902814454
+          ]
+        },
+        "ece": {
+          "mean": 0.32003562791369505,
+          "std": 0.054856789311149276,
+          "values": [
+            0.36356738086279466,
+            0.35388126880898196,
+            0.24265823406930853
+          ]
+        },
+        "nll": {
+          "mean": 1.7007286006083255,
+          "std": 0.5056608250869629,
+          "values": [
+            2.2263523627996307,
+            1.857832247335039,
+            1.0180011916903076
+          ]
+        },
+        "brier_score": {
+          "mean": 0.36315177852029973,
+          "std": 0.029314431829027918,
+          "values": [
+            0.393867747163163,
+            0.37190604882045153,
+            0.32368153957728474
+          ]
+        },
+        "mean_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        },
+        "std_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        }
+      },
+      "BCIM_NoModDrop": {
+        "macro_f1": {
+          "mean": 0.493314187740396,
+          "std": 0.015205003201134614,
+          "values": [
+            0.4720207521358697,
+            0.5065552038363581,
+            0.5013666072489602
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6585906662292268,
+          "std": 0.015329450285170701,
+          "values": [
+            0.679890560875513,
+            0.6514369933677229,
+            0.6444444444444445
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.7133956386292835,
+          "std": 0.04318510660836617,
+          "values": [
+            0.7741433021806854,
+            0.6884735202492211,
+            0.677570093457944
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6128953862728149,
+          "std": 0.005047808140627353,
+          "values": [
+            0.6060975609756097,
+            0.6181818181818182,
+            0.614406779661017
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5484588496981252,
+          "std": 0.0046917137147230075,
+          "values": [
+            0.553860819828408,
+            0.5490943755958055,
+            0.5424213536701621
+          ]
+        },
+        "auroc": {
+          "mean": 0.5077014142434703,
+          "std": 0.0009346506049148118,
+          "values": [
+            0.506504167719121,
+            0.5078149517401853,
+            0.5087851232711046
+          ]
+        },
+        "ece": {
+          "mean": 0.290054254915368,
+          "std": 0.06654974845407352,
+          "values": [
+            0.37034889555436773,
+            0.29242612488026926,
+            0.207387744311467
+          ]
+        },
+        "nll": {
+          "mean": 1.385960505654409,
+          "std": 0.5086183234574347,
+          "values": [
+            2.078936032598679,
+            1.2064385702046911,
+            0.8725069141598576
+          ]
+        },
+        "brier_score": {
+          "mean": 0.3469884606057798,
+          "std": 0.03641843498844699,
+          "values": [
+            0.39176498832535095,
+            0.34663994571338186,
+            0.3025604477786065
+          ]
+        },
+        "mean_gate_g": {
+          "mean": 0.5343383153279623,
+          "std": 0.0187768280745619,
+          "values": [
+            0.512257993221283,
+            0.5326035618782043,
+            0.5581533908843994
+          ]
+        },
+        "std_gate_g": {
+          "mean": 0.006579630387326081,
+          "std": 0.0013391853277135311,
+          "values": [
+            0.00843439158052206,
+            0.005983944982290268,
+            0.0053205545991659164
+          ]
+        }
+      },
+      "BCIM_Full": {
+        "macro_f1": {
+          "mean": 0.47656872598583394,
+          "std": 0.026991916687493907,
+          "values": [
+            0.44205998658742457,
+            0.5079548163356324,
+            0.47969137503444476
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6876812866588912,
+          "std": 0.04588238111711277,
+          "values": [
+            0.7228915662650602,
+            0.6228748068006182,
+            0.7172774869109948
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.7897196261682242,
+          "std": 0.11539803138664718,
+          "values": [
+            0.8878504672897196,
+            0.6277258566978193,
+            0.8535825545171339
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6154113286573147,
+          "std": 0.004094535685905918,
+          "values": [
+            0.6096256684491979,
+            0.6180981595092024,
+            0.618510158013544
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5687956784238958,
+          "std": 0.024120698715409426,
+          "values": [
+            0.5834127740705434,
+            0.5347950428979981,
+            0.5881792183031459
+          ]
+        },
+        "auroc": {
+          "mean": 0.5124795568720802,
+          "std": 0.006067627091010684,
+          "values": [
+            0.5047341309023552,
+            0.5195507742236714,
+            0.5131537654902141
+          ]
+        },
+        "ece": {
+          "mean": 0.0249563308227316,
+          "std": 0.007437821541694062,
+          "values": [
+            0.02425402275031812,
+            0.01621837838702926,
+            0.034396591330847416
+          ]
+        },
+        "nll": {
+          "mean": 0.6818148647719434,
+          "std": 0.004574788787996419,
+          "values": [
+            0.678994240668213,
+            0.688267606638021,
+            0.6781827470095962
+          ]
+        },
+        "brier_score": {
+          "mean": 0.24436728269739635,
+          "std": 0.0022690809273695914,
+          "values": [
+            0.24294309199099948,
+            0.24756973003501148,
+            0.24258902606617805
+          ]
+        },
+        "mean_gate_g": {
+          "mean": 0.5105571746826172,
+          "std": 0.010688512373375876,
+          "values": [
+            0.5044549107551575,
+            0.5016317367553711,
+            0.525584876537323
+          ]
+        },
+        "std_gate_g": {
+          "mean": 0.003841294441372156,
+          "std": 0.0011719165181251407,
+          "values": [
+            0.0054985652677714825,
+            0.0029995234217494726,
+            0.0030257946345955133
+          ]
+        }
+      },
+      "CalibratedCascade": {
+        "macro_f1": {
+          "mean": 0.47656872598583394,
+          "std": 0.026991916687493907,
+          "values": [
+            0.44205998658742457,
+            0.5079548163356324,
+            0.47969137503444476
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6876812866588912,
+          "std": 0.04588238111711277,
+          "values": [
+            0.7228915662650602,
+            0.6228748068006182,
+            0.7172774869109948
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.7897196261682242,
+          "std": 0.11539803138664718,
+          "values": [
+            0.8878504672897196,
+            0.6277258566978193,
+            0.8535825545171339
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6154113286573147,
+          "std": 0.004094535685905918,
+          "values": [
+            0.6096256684491979,
+            0.6180981595092024,
+            0.618510158013544
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5687956784238958,
+          "std": 0.024120698715409426,
+          "values": [
+            0.5834127740705434,
+            0.5347950428979981,
+            0.5881792183031459
+          ]
+        },
+        "auroc": {
+          "mean": 0.5124801947231854,
+          "std": 0.006068370464703013,
+          "values": [
+            0.5047341309023552,
+            0.5195526877769868,
+            0.5131537654902141
+          ]
+        },
+        "ece": {
+          "mean": 0.024956332512343332,
+          "std": 0.007437823364344813,
+          "values": [
+            0.024254024365500518,
+            0.016218377880894443,
+            0.03439659529063504
+          ]
+        },
+        "nll": {
+          "mean": 0.6818148648737608,
+          "std": 0.004574788386246465,
+          "values": [
+            0.678994239424107,
+            0.6882676063014032,
+            0.6781827488957722
+          ]
+        },
+        "brier_score": {
+          "mean": 0.24436728273357836,
+          "std": 0.002269080740862262,
+          "values": [
+            0.2429430913832624,
+            0.24756972986206416,
+            0.24258902695540854
+          ]
+        },
+        "escalation_rate": {
+          "mean": 1.0,
+          "std": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "early_exit_rate": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "early_exit_fnr": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "abstention_rate": {
+          "mean": 0.9049888782967906,
+          "std": 0.06767828644462869,
+          "values": [
+            0.8674928503336511,
+            1.0,
+            0.8474737845567207
+          ]
+        },
+        "selective_macro_f1": {
+          "mean": 0.43259675078420984,
+          "std": 0.054759699916460486,
+          "values": [
+            0.3794642857142857,
+            0.5079548163356324,
+            0.4103711503027112
+          ]
+        },
+        "mean_stage1_conf": {
+          "mean": 0.5550546188470097,
+          "std": 0.023711099833269602,
+          "values": [
+            0.5759343044329156,
+            0.5673381875569584,
+            0.5218913645511551
+          ]
+        },
+        "mean_stage2_conf": {
+          "mean": 0.5450161136909574,
+          "std": 0.01877388777917755,
+          "values": [
+            0.560334637419136,
+            0.5185766650171036,
+            0.5561370386366324
+          ]
+        }
+      }
+    },
+    "Image Blur+Dark": {
+      "TextOnly": {
+        "macro_f1": {
+          "mean": 0.4971524751270753,
+          "std": 0.011383354245765793,
+          "values": [
+            0.48331162759634005,
+            0.5111928943664651,
+            0.49695290341842063
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6203913839492798,
+          "std": 0.03741292092530351,
+          "values": [
+            0.6690042075736325,
+            0.6141732283464567,
+            0.5779967159277504
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.6329179646936657,
+          "std": 0.08149790459170154,
+          "values": [
+            0.7429906542056075,
+            0.6074766355140186,
+            0.5482866043613707
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6135161955794349,
+          "std": 0.005418055708583123,
+          "values": [
+            0.6084183673469388,
+            0.6210191082802548,
+            0.6111111111111112
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5309818875119161,
+          "std": 0.016401001462426366,
+          "values": [
+            0.550047664442326,
+            0.5328884652049571,
+            0.5100095328884652
+          ]
+        },
+        "auroc": {
+          "mean": 0.5060162116236883,
+          "std": 0.0005298297064251027,
+          "values": [
+            0.5053081968969819,
+            0.5061578145690295,
+            0.5065826234050533
+          ]
+        },
+        "ece": {
+          "mean": 0.12904626051903548,
+          "std": 0.10619632715359435,
+          "values": [
+            0.01258308533490325,
+            0.26939810426567323,
+            0.10515759195652999
+          ]
+        },
+        "nll": {
+          "mean": 0.8477955601010446,
+          "std": 0.20069283103484178,
+          "values": [
+            0.6847329647582425,
+            1.1305092654109405,
+            0.7281444501339509
+          ]
+        },
+        "brier_score": {
+          "mean": 0.28390166879663925,
+          "std": 0.04114309537814698,
+          "values": [
+            0.245818299822418,
+            0.34104025869118343,
+            0.2648464478763163
+          ]
+        },
+        "mean_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        },
+        "std_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        }
+      },
+      "ImageOnly": {
+        "macro_f1": {
+          "mean": 0.4948783762371629,
+          "std": 0.0019718047039891475,
+          "values": [
+            0.4967790570175439,
+            0.4956951182203575,
+            0.4921609534735873
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.5945409475815976,
+          "std": 0.04683354560939133,
+          "values": [
+            0.631578947368421,
+            0.623574144486692,
+            0.5284697508896797
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.5851505711318795,
+          "std": 0.08687748133803103,
+          "values": [
+            0.6542056074766355,
+            0.6386292834890965,
+            0.46261682242990654
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.611953390106542,
+          "std": 0.003033893211724903,
+          "values": [
+            0.6104651162790697,
+            0.6092124814264487,
+            0.6161825726141079
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5185891325071497,
+          "std": 0.01696389935181333,
+          "values": [
+            0.5328884652049571,
+            0.5281220209723546,
+            0.4947569113441373
+          ]
+        },
+        "auroc": {
+          "mean": 0.4944149757233869,
+          "std": 0.02214015208083321,
+          "values": [
+            0.49847298445429283,
+            0.46549863372293276,
+            0.5192733089929352
+          ]
+        },
+        "ece": {
+          "mean": 0.21209245203188487,
+          "std": 0.10169070971227973,
+          "values": [
+            0.22660072355773536,
+            0.32874809475992395,
+            0.0809285377779952
+          ]
+        },
+        "nll": {
+          "mean": 1.0237897430927236,
+          "std": 0.30390616063237696,
+          "values": [
+            0.933827136727895,
+            1.4327332404622588,
+            0.7048088520880175
+          ]
+        },
+        "brier_score": {
+          "mean": 0.3162411930843985,
+          "std": 0.05097414260974056,
+          "values": [
+            0.3130104120432884,
+            0.3802241742478151,
+            0.255488992962092
+          ]
+        },
+        "mean_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        },
+        "std_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        }
+      },
+      "NaiveConcat": {
+        "macro_f1": {
+          "mean": 0.4899012603564094,
+          "std": 0.009078179553828473,
+          "values": [
+            0.498782247209394,
+            0.47743169036999067,
+            0.4934898434898435
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.5774632654004193,
+          "std": 0.015478876688587101,
+          "values": [
+            0.5737976782752903,
+            0.5979860573199071,
+            0.5606060606060606
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.5529595015576324,
+          "std": 0.03513028000838477,
+          "values": [
+            0.5389408099688473,
+            0.6012461059190031,
+            0.5186915887850467
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6060421527424773,
+          "std": 0.008110018016844236,
+          "values": [
+            0.6134751773049646,
+            0.5947611710323575,
+            0.6098901098901099
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5058786145535431,
+          "std": 0.003145692703085984,
+          "values": [
+            0.5100095328884652,
+            0.5052430886558628,
+            0.5023832221163013
+          ]
+        },
+        "auroc": {
+          "mean": 0.49637254076506415,
+          "std": 0.011106565915998104,
+          "values": [
+            0.5064371933530811,
+            0.4808969972521375,
+            0.5017834316899739
+          ]
+        },
+        "ece": {
+          "mean": 0.3595039647868173,
+          "std": 0.03648562923473979,
+          "values": [
+            0.39381954192656554,
+            0.37571731022759436,
+            0.308975042206292
+          ]
+        },
+        "nll": {
+          "mean": 1.7518659262628107,
+          "std": 0.40164521408684656,
+          "values": [
+            2.174142743496606,
+            1.8697260498895614,
+            1.2117289854022644
+          ]
+        },
+        "brier_score": {
+          "mean": 0.3978457661737369,
+          "std": 0.024443246648820686,
+          "values": [
+            0.42129253437780245,
+            0.40812000139042226,
+            0.364124762752986
+          ]
+        },
+        "mean_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        },
+        "std_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        }
+      },
+      "BCIM_NoModDrop": {
+        "macro_f1": {
+          "mean": 0.49987031455405306,
+          "std": 0.008480443083516323,
+          "values": [
+            0.49715529570779704,
+            0.5113445614373258,
+            0.4911110865170363
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6164197358441523,
+          "std": 0.046378369973023366,
+          "values": [
+            0.6347305389221557,
+            0.6618075801749271,
+            0.5527210884353742
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.6246105919003114,
+          "std": 0.08585366840822846,
+          "values": [
+            0.660436137071651,
+            0.7071651090342679,
+            0.5062305295950156
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6138276830248164,
+          "std": 0.005799581897174819,
+          "values": [
+            0.6109510086455331,
+            0.6219178082191781,
+            0.6086142322097379
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5303463616142358,
+          "std": 0.024333256713157492,
+          "values": [
+            0.5347950428979981,
+            0.55767397521449,
+            0.49857006673021925
+          ]
+        },
+        "auroc": {
+          "mean": 0.5014409056465131,
+          "std": 0.0225663557330561,
+          "values": [
+            0.48291005533996184,
+            0.5332078042358416,
+            0.4882048573637358
+          ]
+        },
+        "ece": {
+          "mean": 0.3063386548046077,
+          "std": 0.055112813106555865,
+          "values": [
+            0.3812169387597555,
+            0.2876362467133447,
+            0.250162778940723
+          ]
+        },
+        "nll": {
+          "mean": 1.36363845517105,
+          "std": 0.43860944709063826,
+          "values": [
+            1.9727913656457012,
+            1.1603878079044945,
+            0.9577361919629546
+          ]
+        },
+        "brier_score": {
+          "mean": 0.35843233949786485,
+          "std": 0.03332576111152254,
+          "values": [
+            0.4055201006531865,
+            0.33661083882253,
+            0.333166079017878
+          ]
+        },
+        "mean_gate_g": {
+          "mean": 0.5322416623433431,
+          "std": 0.01928587953920958,
+          "values": [
+            0.509413480758667,
+            0.5307300686836243,
+            0.556581437587738
+          ]
+        },
+        "std_gate_g": {
+          "mean": 0.007251557428389788,
+          "std": 0.001254064767693623,
+          "values": [
+            0.008928940631449223,
+            0.006911671254783869,
+            0.005914060398936272
+          ]
+        }
+      },
+      "BCIM_Full": {
+        "macro_f1": {
+          "mean": 0.5037274309204897,
+          "std": 0.012011789590598825,
+          "values": [
+            0.4867948264662594,
+            0.5110148296101332,
+            0.5133726366850764
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.5875293629666932,
+          "std": 0.05234116853607764,
+          "values": [
+            0.6614509246088194,
+            0.5539000876424189,
+            0.5472370766488414
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.564901349948079,
+          "std": 0.1128564123177473,
+          "values": [
+            0.7242990654205608,
+            0.49221183800623053,
+            0.4781931464174455
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6271628699516544,
+          "std": 0.013349979731274114,
+          "values": [
+            0.6086387434554974,
+            0.6332665330661322,
+            0.6395833333333333
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5255799173816333,
+          "std": 0.014610186123384362,
+          "values": [
+            0.546234509056244,
+            0.5147759771210677,
+            0.5157292659675882
+          ]
+        },
+        "auroc": {
+          "mean": 0.5221423632638585,
+          "std": 0.024840754429557108,
+          "values": [
+            0.4872021554264545,
+            0.5427717437063231,
+            0.5364531906587982
+          ]
+        },
+        "ece": {
+          "mean": 0.018860192271615336,
+          "std": 0.007717722117738032,
+          "values": [
+            0.008014917913451413,
+            0.023219875970036746,
+            0.02534578293135784
+          ]
+        },
+        "nll": {
+          "mean": 0.6905430548341358,
+          "std": 0.0019214305665726877,
+          "values": [
+            0.6884032592858904,
+            0.6901625046112514,
+            0.6930634006052655
+          ]
+        },
+        "brier_score": {
+          "mean": 0.24868717995217993,
+          "std": 0.0009389596142804009,
+          "values": [
+            0.2476346436735865,
+            0.24851231096326423,
+            0.24991458521968904
+          ]
+        },
+        "mean_gate_g": {
+          "mean": 0.5118674635887146,
+          "std": 0.009638511191544208,
+          "values": [
+            0.508080244064331,
+            0.5024211406707764,
+            0.5251010060310364
+          ]
+        },
+        "std_gate_g": {
+          "mean": 0.004153707064688206,
+          "std": 0.001419745630089803,
+          "values": [
+            0.006161241326481104,
+            0.003120425157248974,
+            0.0031794547103345394
+          ]
+        }
+      },
+      "CalibratedCascade": {
+        "macro_f1": {
+          "mean": 0.5037274309204897,
+          "std": 0.012011789590598825,
+          "values": [
+            0.4867948264662594,
+            0.5110148296101332,
+            0.5133726366850764
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.5875293629666932,
+          "std": 0.05234116853607764,
+          "values": [
+            0.6614509246088194,
+            0.5539000876424189,
+            0.5472370766488414
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.564901349948079,
+          "std": 0.1128564123177473,
+          "values": [
+            0.7242990654205608,
+            0.49221183800623053,
+            0.4781931464174455
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6271628699516544,
+          "std": 0.013349979731274114,
+          "values": [
+            0.6086387434554974,
+            0.6332665330661322,
+            0.6395833333333333
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5255799173816333,
+          "std": 0.014610186123384362,
+          "values": [
+            0.546234509056244,
+            0.5147759771210677,
+            0.5157292659675882
+          ]
+        },
+        "auroc": {
+          "mean": 0.5221423632638585,
+          "std": 0.024840754429557108,
+          "values": [
+            0.4872021554264545,
+            0.5427717437063231,
+            0.5364531906587982
+          ]
+        },
+        "ece": {
+          "mean": 0.01886019261710616,
+          "std": 0.007717722451596369,
+          "values": [
+            0.00801491784902973,
+            0.02321987602118778,
+            0.025345783981100968
+          ]
+        },
+        "nll": {
+          "mean": 0.6905430536887383,
+          "std": 0.0019214308827868996,
+          "values": [
+            0.688403256710527,
+            0.690162505134681,
+            0.6930633992210066
+          ]
+        },
+        "brier_score": {
+          "mean": 0.24868717938395435,
+          "std": 0.0009389597742846417,
+          "values": [
+            0.24763464239826474,
+            0.24851231122328316,
+            0.24991458453031512
+          ]
+        },
+        "escalation_rate": {
+          "mean": 1.0,
+          "std": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "early_exit_rate": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "early_exit_fnr": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "abstention_rate": {
+          "mean": 0.9637750238322211,
+          "std": 0.02883074984992376,
+          "values": [
+            0.9618684461391802,
+            1.0,
+            0.9294566253574833
+          ]
+        },
+        "selective_macro_f1": {
+          "mean": 0.44320721840986055,
+          "std": 0.0653952495206678,
+          "values": [
+            0.3548387096774194,
+            0.5110148296101332,
+            0.46376811594202894
+          ]
+        },
+        "mean_stage1_conf": {
+          "mean": 0.5414009676730641,
+          "std": 0.017392194561996747,
+          "values": [
+            0.5584168042644249,
+            0.5482741620271759,
+            0.5175119367275912
+          ]
+        },
+        "mean_stage2_conf": {
+          "mean": 0.5330448722765738,
+          "std": 0.012669386117504533,
+          "values": [
+            0.5429008757481653,
+            0.5151586911328672,
+            0.5410750499486892
+          ]
+        }
+      }
+    },
+    "Conflicting Inputs": {
+      "TextOnly": {
+        "macro_f1": {
+          "mean": 0.4971524751270753,
+          "std": 0.011383354245765793,
+          "values": [
+            0.48331162759634005,
+            0.5111928943664651,
+            0.49695290341842063
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6203913839492798,
+          "std": 0.03741292092530351,
+          "values": [
+            0.6690042075736325,
+            0.6141732283464567,
+            0.5779967159277504
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.6329179646936657,
+          "std": 0.08149790459170154,
+          "values": [
+            0.7429906542056075,
+            0.6074766355140186,
+            0.5482866043613707
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6135161955794349,
+          "std": 0.005418055708583123,
+          "values": [
+            0.6084183673469388,
+            0.6210191082802548,
+            0.6111111111111112
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5309818875119161,
+          "std": 0.016401001462426366,
+          "values": [
+            0.550047664442326,
+            0.5328884652049571,
+            0.5100095328884652
+          ]
+        },
+        "auroc": {
+          "mean": 0.5060162116236883,
+          "std": 0.0005298297064251027,
+          "values": [
+            0.5053081968969819,
+            0.5061578145690295,
+            0.5065826234050533
+          ]
+        },
+        "ece": {
+          "mean": 0.12904626051903548,
+          "std": 0.10619632715359435,
+          "values": [
+            0.01258308533490325,
+            0.26939810426567323,
+            0.10515759195652999
+          ]
+        },
+        "nll": {
+          "mean": 0.8477955601010446,
+          "std": 0.20069283103484178,
+          "values": [
+            0.6847329647582425,
+            1.1305092654109405,
+            0.7281444501339509
+          ]
+        },
+        "brier_score": {
+          "mean": 0.28390166879663925,
+          "std": 0.04114309537814698,
+          "values": [
+            0.245818299822418,
+            0.34104025869118343,
+            0.2648464478763163
+          ]
+        },
+        "mean_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        },
+        "std_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        }
+      },
+      "ImageOnly": {
+        "macro_f1": {
+          "mean": 0.5027667344047047,
+          "std": 0.013746729229661052,
+          "values": [
+            0.5191449935328529,
+            0.4855071408106678,
+            0.5036480688705931
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6162150991190497,
+          "std": 0.021697816324032164,
+          "values": [
+            0.6429112964366944,
+            0.6159695817490495,
+            0.5897644191714053
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.6188992731048805,
+          "std": 0.03969841091093514,
+          "values": [
+            0.660436137071651,
+            0.6308411214953271,
+            0.5654205607476636
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.61479144641046,
+          "std": 0.010062533012509154,
+          "values": [
+            0.6262924667651403,
+            0.6017830609212481,
+            0.6162988115449916
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5293930727677153,
+          "std": 0.015279078843560633,
+          "values": [
+            0.5510009532888466,
+            0.5185891325071497,
+            0.5185891325071497
+          ]
+        },
+        "auroc": {
+          "mean": 0.5106227723050153,
+          "std": 0.02198375649137246,
+          "values": [
+            0.5331963229159491,
+            0.48082236867283595,
+            0.5178496253262608
+          ]
+        },
+        "ece": {
+          "mean": 0.203223737758361,
+          "std": 0.10427491008238339,
+          "values": [
+            0.20407801221841296,
+            0.33050461895472005,
+            0.07508858210195007
+          ]
+        },
+        "nll": {
+          "mean": 1.00940059568014,
+          "std": 0.3003381476258558,
+          "values": [
+            0.9083108144896728,
+            1.4172130981339677,
+            0.7026778744167792
+          ]
+        },
+        "brier_score": {
+          "mean": 0.31040769634185983,
+          "std": 0.049529969810869545,
+          "values": [
+            0.301927071965081,
+            0.37486333981584014,
+            0.25443267724465835
+          ]
+        },
+        "mean_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        },
+        "std_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        }
+      },
+      "NaiveConcat": {
+        "macro_f1": {
+          "mean": 0.4805993766147598,
+          "std": 0.00427219675696481,
+          "values": [
+            0.48582003720599926,
+            0.4753554129090694,
+            0.48062267972921074
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6026323231934528,
+          "std": 0.018562277415410854,
+          "values": [
+            0.6098310291858678,
+            0.6208955223880597,
+            0.5771704180064309
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.608515057113188,
+          "std": 0.03691146954761415,
+          "values": [
+            0.618380062305296,
+            0.6479750778816199,
+            0.559190031152648
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.5979497350490887,
+          "std": 0.002525338782074171,
+          "values": [
+            0.6015151515151516,
+            0.5959885386819485,
+            0.5963455149501661
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5100095328884652,
+          "std": 0.008088924093649731,
+          "values": [
+            0.5157292659675882,
+            0.5157292659675882,
+            0.49857006673021925
+          ]
+        },
+        "auroc": {
+          "mean": 0.4767063154913622,
+          "std": 0.014862006005070856,
+          "values": [
+            0.49045710961598815,
+            0.4560648158779,
+            0.48359702098019847
+          ]
+        },
+        "ece": {
+          "mean": 0.3389108073027221,
+          "std": 0.04297313483170317,
+          "values": [
+            0.3792365522704654,
+            0.3581231960305937,
+            0.2793726736071073
+          ]
+        },
+        "nll": {
+          "mean": 1.6087579504871323,
+          "std": 0.4062295634379878,
+          "values": [
+            2.006790800440471,
+            1.7685047832237417,
+            1.0509782677971842
+          ]
+        },
+        "brier_score": {
+          "mean": 0.3833515779238191,
+          "std": 0.02798849805313999,
+          "values": [
+            0.4057791186971642,
+            0.4003829504125311,
+            0.34389266466176194
+          ]
+        },
+        "mean_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        },
+        "std_gate_g": {
+          "mean": NaN,
+          "std": NaN,
+          "values": []
+        }
+      },
+      "BCIM_NoModDrop": {
+        "macro_f1": {
+          "mean": 0.49192814575405225,
+          "std": 0.017623110730622064,
+          "values": [
+            0.4708333931588343,
+            0.5139698514120702,
+            0.49098119269125223
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6005585155868406,
+          "std": 0.03251292464719485,
+          "values": [
+            0.5898832684824903,
+            0.6446280991735537,
+            0.5671641791044776
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.5970924195223261,
+          "std": 0.05552886073644915,
+          "values": [
+            0.5903426791277259,
+            0.6682242990654206,
+            0.5327102803738317
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6061496868248765,
+          "std": 0.013561761111943368,
+          "values": [
+            0.5894245723172629,
+            0.6226415094339622,
+            0.6063829787234043
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5163647918652686,
+          "std": 0.023224971991892735,
+          "values": [
+            0.49761677788369874,
+            0.5490943755958055,
+            0.5023832221163013
+          ]
+        },
+        "auroc": {
+          "mean": 0.49269724269724274,
+          "std": 0.019746014323236506,
+          "values": [
+            0.48067502506754844,
+            0.520536254181114,
+            0.4768804488430657
+          ]
+        },
+        "ece": {
+          "mean": 0.3072167984620225,
+          "std": 0.06970065835235292,
+          "values": [
+            0.4033668472578604,
+            0.2779473250942017,
+            0.24033622303400526
+          ]
+        },
+        "nll": {
+          "mean": 1.3297962988999588,
+          "std": 0.4125770958773929,
+          "values": [
+            1.9025076792349922,
+            1.1400379492237338,
+            0.94684326824115
+          ]
+        },
+        "brier_score": {
+          "mean": 0.3636598958854876,
+          "std": 0.04129650418233386,
+          "values": [
+            0.4218389807731148,
+            0.33898594488008577,
+            0.33015476200326216
+          ]
+        },
+        "mean_gate_g": {
+          "mean": 0.5337760051091512,
+          "std": 0.02057056670169759,
+          "values": [
+            0.508719801902771,
+            0.5335032343864441,
+            0.5591049790382385
+          ]
+        },
+        "std_gate_g": {
+          "mean": 0.007255193156500657,
+          "std": 0.001521479682018999,
+          "values": [
+            0.009397418238222599,
+            0.006358735729008913,
+            0.00600942550227046
+          ]
+        }
+      },
+      "BCIM_Full": {
+        "macro_f1": {
+          "mean": 0.5027179589296086,
+          "std": 0.02143878872243443,
+          "values": [
+            0.4727310390627142,
+            0.5215871085436303,
+            0.5138357291824813
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6306937730606165,
+          "std": 0.03047045223133189,
+          "values": [
+            0.6436285097192225,
+            0.5886287625418061,
+            0.6598240469208211
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.6484942886812045,
+          "std": 0.07088320905832504,
+          "values": [
+            0.6962616822429907,
+            0.5482866043613707,
+            0.7009345794392523
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6190137779099906,
+          "std": 0.015396099563537706,
+          "values": [
+            0.5983935742971888,
+            0.6353790613718412,
+            0.6232686980609419
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5389259612329202,
+          "std": 0.013308161163884308,
+          "values": [
+            0.5281220209723546,
+            0.5309818875119161,
+            0.55767397521449
+          ]
+        },
+        "auroc": {
+          "mean": 0.5115463807052593,
+          "std": 0.01840238611721071,
+          "values": [
+            0.4855909435348687,
+            0.5228784434391911,
+            0.5261697551417178
+          ]
+        },
+        "ece": {
+          "mean": 0.013969035850542488,
+          "std": 0.000353349605656583,
+          "values": [
+            0.013519397909238957,
+            0.014005034252844998,
+            0.01438267538954351
+          ]
+        },
+        "nll": {
+          "mean": 0.6879016951130367,
+          "std": 0.0029591965028645034,
+          "values": [
+            0.6891555755361625,
+            0.6907325148450247,
+            0.683816994957923
+          ]
+        },
+        "brier_score": {
+          "mean": 0.24739759818537485,
+          "std": 0.0014576415511376826,
+          "values": [
+            0.24800647915884974,
+            0.24879874449135997,
+            0.24538757090591476
+          ]
+        },
+        "mean_gate_g": {
+          "mean": 0.5112911860148112,
+          "std": 0.010795675562274919,
+          "values": [
+            0.5045217275619507,
+            0.5028247237205505,
+            0.5265271067619324
+          ]
+        },
+        "std_gate_g": {
+          "mean": 0.004050032002851367,
+          "std": 0.0011591988619653424,
+          "values": [
+            0.0056874011643230915,
+            0.003161492757499218,
+            0.0033012020867317915
+          ]
+        }
+      },
+      "CalibratedCascade": {
+        "macro_f1": {
+          "mean": 0.5027179589296086,
+          "std": 0.02143878872243443,
+          "values": [
+            0.4727310390627142,
+            0.5215871085436303,
+            0.5138357291824813
+          ]
+        },
+        "offensive_f1": {
+          "mean": 0.6306937730606165,
+          "std": 0.03047045223133189,
+          "values": [
+            0.6436285097192225,
+            0.5886287625418061,
+            0.6598240469208211
+          ]
+        },
+        "offensive_recall": {
+          "mean": 0.6484942886812045,
+          "std": 0.07088320905832504,
+          "values": [
+            0.6962616822429907,
+            0.5482866043613707,
+            0.7009345794392523
+          ]
+        },
+        "offensive_precision": {
+          "mean": 0.6190137779099906,
+          "std": 0.015396099563537706,
+          "values": [
+            0.5983935742971888,
+            0.6353790613718412,
+            0.6232686980609419
+          ]
+        },
+        "accuracy": {
+          "mean": 0.5389259612329202,
+          "std": 0.013308161163884308,
+          "values": [
+            0.5281220209723546,
+            0.5309818875119161,
+            0.55767397521449
+          ]
+        },
+        "auroc": {
+          "mean": 0.5115463807052593,
+          "std": 0.01840238611721071,
+          "values": [
+            0.4855909435348687,
+            0.5228784434391911,
+            0.5261697551417178
+          ]
+        },
+        "ece": {
+          "mean": 0.013969036535071084,
+          "std": 0.0003533509091846969,
+          "values": [
+            0.013519396483475516,
+            0.014005036102408119,
+            0.014382677019329621
+          ]
+        },
+        "nll": {
+          "mean": 0.6879016947893187,
+          "std": 0.0029591967424762305,
+          "values": [
+            0.6891555752384482,
+            0.6907325148088269,
+            0.6838169943206811
+          ]
+        },
+        "brier_score": {
+          "mean": 0.24739759803530703,
+          "std": 0.0014576416571934817,
+          "values": [
+            0.2480064790150911,
+            0.2487987444724057,
+            0.2453875706184243
+          ]
+        },
+        "escalation_rate": {
+          "mean": 1.0,
+          "std": 0.0,
+          "values": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "early_exit_rate": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "early_exit_fnr": {
+          "mean": 0.0,
+          "std": 0.0,
+          "values": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "abstention_rate": {
+          "mean": 0.967270416269463,
+          "std": 0.027676404941743473,
+          "values": [
+            0.9694947569113441,
+            1.0,
+            0.9323164918970448
+          ]
+        },
+        "selective_macro_f1": {
+          "mean": 0.4713155874002126,
+          "std": 0.0369092248755957,
+          "values": [
+            0.4340136054421769,
+            0.5215871085436303,
+            0.4583460482148306
+          ]
+        },
+        "mean_stage1_conf": {
+          "mean": 0.5414009676730641,
+          "std": 0.017392194561996747,
+          "values": [
+            0.5584168042644249,
+            0.5482741620271759,
+            0.5175119367275912
+          ]
+        },
+        "mean_stage2_conf": {
+          "mean": 0.5339698556868329,
+          "std": 0.012034732302531399,
+          "values": [
+            0.5416414174558302,
+            0.516976851409508,
+            0.5432912981951604
+          ]
+        }
+      }
+    }
+  }
+}
